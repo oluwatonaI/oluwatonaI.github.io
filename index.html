@@ -617,14 +617,14 @@
   <section id="sql-project">
     <div class="sec-label"><span class="sec-num">03</span><h2>Apply Filters to SQL Queries</h2><span class="feat-tag">Completed Project</span></div>
     <div class="sec-rule"></div>
-    <p class="sec-intro">A completed portfolio document from the Google Cybersecurity Professional Certificate — investigating login attempts and employee machines with SQL filters. Tap the project to expand all six queries and how each one works.</p>
+    <p class="sec-intro">A completed portfolio document from the Google Cybersecurity Professional Certificate — investigating login attempts and employee machines with SQL filters. Two example queries are shown below; the full set of six is in the linked document.</p>
 
     <div class="card sql-doc-bar reveal">
       <div>
         <h3>Full portfolio document</h3>
-        <p>“Apply Filters to SQL Queries” — project description, the six queries with explanations, and summary, ready to share with employers and recruiters.</p>
+        <p>“Apply Filters to SQL Queries” — project description, all six queries with explanations, and summary, ready to share with employers and recruiters.</p>
       </div>
-      <a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">Open the document ↗</a>
+      <a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">View all 6 queries ↗</a>
     </div>
 
     <div class="project open reveal">
@@ -636,7 +636,7 @@
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p><strong>Project description:</strong> As a security professional at a large organization, I investigated potential security issues involving login attempts and employee machines. Using SQL filters — AND, OR, NOT, and LIKE — I queried the log_in_attempts and employees tables to pull exactly the records each investigation needed. This project shows the six queries I ran and explains how each one works.</p>
+        <p><strong>Project description:</strong> As a security professional at a large organization, I investigated potential security issues involving login attempts and employee machines. Using SQL filters — AND, OR, NOT, and LIKE — I queried the log_in_attempts and employees tables to pull exactly the records each investigation needed. Two examples are shown here — one using AND, one using NOT with LIKE — and all six queries are in the linked document above.</p>
 
         <div class="query-list">
           <article class="query-item">
@@ -646,39 +646,17 @@
           </article>
 
           <article class="query-item">
-            <h4><span>QUERY 2</span>Retrieve login attempts on specific dates</h4>
-            <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> log_in_attempts <span class="kw">WHERE</span> login_date = '2022-05-09' <span class="kw">OR</span> login_date = '2022-05-08';</div>
-            <p>This pulls all login attempts from 2022-05-09 — the day of the suspicious event — and the day before. OR returns a row when either condition is true, so both days come back in one result set. Both conditions are written out in full because SQL needs the column name on each side.</p>
-          </article>
-
-          <article class="query-item">
             <h4><span>QUERY 3</span>Retrieve login attempts outside of Mexico</h4>
             <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> log_in_attempts <span class="kw">WHERE NOT</span> country <span class="kw">LIKE</span> 'MEX%';</div>
             <p>This returns login attempts from everywhere except Mexico. The country column stores Mexico two ways — 'MEX' and 'MEXICO' — so LIKE with the pattern 'MEX%', where % matches any characters after MEX, catches both. NOT flips the match and excludes every row starting with MEX.</p>
           </article>
-
-          <article class="query-item">
-            <h4><span>QUERY 4</span>Retrieve employees in Marketing — East building</h4>
-            <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> employees <span class="kw">WHERE</span> department = 'Marketing' <span class="kw">AND</span> office <span class="kw">LIKE</span> 'East%';</div>
-            <p>This finds Marketing employees whose offices are in the East building (offices like East-170 or East-320), so their machines could be updated. AND requires both conditions: department must equal 'Marketing' and the office must start with 'East'. The 'East%' pattern catches every East office regardless of room number.</p>
-          </article>
-
-          <article class="query-item">
-            <h4><span>QUERY 5</span>Retrieve employees in Finance or Sales</h4>
-            <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> employees <span class="kw">WHERE</span> department = 'Finance' <span class="kw">OR</span> department = 'Sales';</div>
-            <p>This pulls employees from either the Finance or the Sales department for a different security update. OR returns a row when at least one condition is true. Both conditions are written out completely — department = … on each side — because SQL can't guess the column from just one side.</p>
-          </article>
-
-          <article class="query-item">
-            <h4><span>QUERY 6</span>Retrieve all employees not in IT</h4>
-            <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> employees <span class="kw">WHERE NOT</span> department = 'Information Technology';</div>
-            <p>This returns every employee except those in the Information Technology department, since IT already had this update. NOT negates the condition, so all rows where the department is anything other than 'Information Technology' come back.</p>
-          </article>
         </div>
+
+        <p><a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">View all 6 queries ↗</a></p>
 
         <div class="sql-summary">
           <strong>Summary</strong>
-          <p>Across these six queries, I used AND to combine conditions, OR to include multiple values, NOT to exclude data, and LIKE with % to match patterns in text. Filtering by dates and times focused the investigation on the after-hours and event-day windows that mattered, and pattern matching handled real-world values like 'MEX' versus 'MEXICO'. Together, these filters turned two large tables into precise, investigation-ready answers.</p>
+          <p>Across the full set of six queries, I used AND to combine conditions, OR to include multiple values, NOT to exclude data, and LIKE with % to match patterns in text. Filtering by dates and times focused the investigation on the after-hours and event-day windows that mattered, and pattern matching handled real-world values like 'MEX' versus 'MEXICO'. Together, these filters turned two large tables into precise, investigation-ready answers.</p>
         </div>
       </div>
     </div>
@@ -719,7 +697,7 @@
           <li><strong>Logins outside Mexico:</strong> used NOT with LIKE to return logins originating outside Mexico, handling both “MEX” and “MEXICO” values.</li>
           <li><strong>Employees needing updates:</strong> filtered employees by department and office to identify who needed machine security updates.</li>
         </ul>
-        <p><a class="journal-link" href="#sql-project">See the full SQL project with all six queries ↑</a></p>
+        <p><a class="journal-link" href="#sql-project">See the SQL project examples ↑</a></p>
       </div>
     </div>
 
