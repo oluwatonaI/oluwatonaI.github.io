@@ -6,17 +6,17 @@
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
 <title>Israel Oluwatona — Cybersecurity Portfolio</title>
-<meta name="description" content="Entry-level Cybersecurity Analyst portfolio for Israel Oluwatona — Merit America trainee, Google Cybersecurity Professional Certificate (expected 01/2027), with a NIST CSF incident report case study, an Apply Filters to SQL Queries project, and hands-on coursework in Linux, Wireshark, Splunk, and Windows forensics." />
+<meta name="description" content="Entry-level Cybersecurity Analyst — Merit America trainee, Google Cybersecurity Certificate (expected Jan 2027). NIST CSF incident report, SQL security investigation, and hands-on labs in Linux, Wireshark, and Splunk." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://oluwatonaI.github.io/" />
 <meta property="og:title" content="Israel Oluwatona — Cybersecurity Portfolio" />
-<meta property="og:description" content="Entry-level Cybersecurity Analyst portfolio — Merit America trainee, Google Cybersecurity Certificate (expected 01/2027), NIST CSF incident report, SQL security investigation, and hands-on labs in Linux, Wireshark, and Splunk." />
+<meta property="og:description" content="Entry-level Cybersecurity Analyst — Merit America trainee, Google Cybersecurity Certificate (expected Jan 2027). NIST CSF incident report, SQL investigation, and hands-on labs." />
 <meta property="og:image" content="https://oluwatonaI.github.io/og-image.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="627" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Israel Oluwatona — Cybersecurity Portfolio" />
-<meta name="twitter:description" content="Entry-level Cybersecurity Analyst portfolio — Merit America trainee, Google Cybersecurity Certificate (expected 01/2027), NIST CSF incident report, SQL security investigation, and hands-on labs in Linux, Wireshark, and Splunk." />
+<meta name="twitter:description" content="Entry-level Cybersecurity Analyst — Merit America trainee, Google Cybersecurity Certificate (expected Jan 2027). NIST CSF incident report, SQL investigation, and hands-on labs." />
 <meta name="twitter:image" content="https://oluwatonaI.github.io/og-image.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +46,6 @@
     --navy-dim:#9db4d4;
     --navy-line:rgba(255,255,255,.13);
     --mint:#3fe0c5;
-    --band:#e7f6ef;
     --shadow-sm:0 1px 2px rgba(8,22,48,.05),0 1px 3px rgba(8,22,48,.04);
     --shadow-md:0 12px 32px -14px rgba(8,22,48,.22),0 3px 8px -3px rgba(8,22,48,.08);
     --radius:16px;
@@ -72,7 +71,6 @@
       --coral-line:rgba(255,130,102,.38);
       --navy:#050b18;
       --navy-2:#081630;
-      --band:#0a1a30;
       --shadow-sm:0 1px 2px rgba(0,0,0,.35);
       --shadow-md:0 12px 30px -14px rgba(0,0,0,.55),0 3px 10px -3px rgba(0,0,0,.4);
     }
@@ -105,64 +103,33 @@
     .brand-mark{width:34px;height:34px;border-radius:10px}
     .topbar nav{flex-wrap:nowrap;gap:2px}
     .topbar nav a{padding:7px 9px;font-size:12.5px;white-space:nowrap}
-    .topbar nav a[href="#summary"],.topbar nav a[href="#education"],.topbar nav a[href="#sql-project"]{display:none}
+    .topbar nav a[href="#skills"],.topbar nav a[href="#experience"]{display:none}
   }
   @media(max-width:420px){.nav-cta{display:none}}
 
-  /* ---------- Hero ---------- */
+  /* ---------- Hero: room to breathe, one short intro ---------- */
   .hero{background:radial-gradient(120% 170% at 10% -20%,var(--navy-2) 0%,var(--navy) 55%,#040a18 100%);color:var(--navy-ink);position:relative;overflow:hidden}
-  .hero-art{position:absolute;top:0;right:-30px;height:100%;width:min(620px,80%);pointer-events:none;opacity:.55}
-  .hero-inner{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:clamp(44px,6.5vw,76px) 24px clamp(48px,6vw,72px)}
-  .hero-eyebrow{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin:0 0 30px}
+  .hero-art{position:absolute;top:0;right:-30px;height:100%;width:min(520px,70%);pointer-events:none;opacity:.4}
+  .hero-inner{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:clamp(76px,10vw,124px) 24px clamp(64px,8vw,96px)}
+  .hero-copy{max-width:640px}
+  .hero-eyebrow{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin:0 0 36px}
   .hero-eyebrow::after{content:"";display:inline-block;vertical-align:middle;width:44px;height:1px;background:var(--coral);margin-left:14px}
-  .hero-grid{display:grid;grid-template-columns:1.3fr .95fr;gap:clamp(26px,4vw,52px);align-items:start}
-  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
-  .name{font-family:"Archivo",Inter,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(52px,9.2vw,108px);line-height:.98;letter-spacing:-.01em;margin:0;color:var(--coral)}
-  .pill-status{display:inline-flex;align-items:center;gap:8px;font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.06em;padding:7px 12px;border-radius:999px;border:1px solid var(--navy-line);background:rgba(255,255,255,.05);color:var(--navy-dim);margin:26px 0 0}
+  .name{font-family:"Archivo",Inter,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(50px,8.5vw,96px);line-height:1;letter-spacing:-.01em;margin:0;color:var(--coral)}
+  .pill-status{display:inline-flex;align-items:center;gap:8px;font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.06em;padding:7px 12px;border-radius:999px;border:1px solid var(--navy-line);background:rgba(255,255,255,.05);color:var(--navy-dim);margin:32px 0 0}
   .pill-status .dot-live{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(63,224,197,.16);flex:0 0 auto}
-  .role-line{margin:18px 0 0;font-size:clamp(17px,2.2vw,21px);line-height:1.45;color:var(--navy-ink);font-weight:500}
+  .role-line{margin:26px 0 0;font-size:clamp(18px,2.3vw,22px);line-height:1.5;color:var(--navy-ink);font-weight:500}
   .role-line strong{color:var(--mint);font-weight:700}
-  .hero-sum{margin:14px 0 0;font-size:15px;line-height:1.75;color:var(--navy-dim);max-width:56ch}
+  .hero-sum{margin:22px 0 0;font-size:16.5px;line-height:1.9;color:var(--navy-dim);max-width:56ch}
   .hero-sum strong{color:var(--navy-ink)}
-  .contact-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+  .contact-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:36px}
   .chip{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:999px;font-size:13.5px;font-weight:600;text-decoration:none;border:1px solid var(--navy-line);background:rgba(255,255,255,.04);color:var(--navy-ink);transition:border-color .18s,background .18s,transform .18s}
   .chip:hover{border-color:rgba(63,224,197,.55);background:rgba(255,255,255,.08);transform:translateY(-1px)}
   .chip.primary{background:var(--coral);border-color:var(--coral);color:#fff}
   .chip.primary:hover{background:#ff8266}
   .chip svg{width:15px;height:15px;flex:0 0 auto}
-  .hero-side{display:flex;flex-direction:column;gap:14px}
-
-  /* Terminal strip inside hero */
-  .term{background:#050d1d;color:#d7e9f5;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.10);box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
-  .term-head{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03)}
-  .d{width:10px;height:10px;border-radius:50%}
-  .term-head span.file{margin-left:7px;font-family:"JetBrains Mono",monospace;font-size:11px;opacity:.6}
-  .term-body{padding:16px 18px 18px;font-family:"JetBrains Mono",monospace;font-size:12.6px;line-height:1.8;overflow-x:auto}
-  .term-body .p{color:var(--mint)}
-  .term-body .dim{color:#8fb0d8}
-  .cursor{display:inline-block;width:7px;height:14px;background:var(--mint);vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}
-  @keyframes blink{50%{opacity:0}}
-  @media (prefers-reduced-motion: reduce){.cursor{animation:none}}
-
-  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-  .stat{background:rgba(255,255,255,.04);border:1px solid var(--navy-line);border-radius:14px;padding:15px 16px}
-  .stat b{display:block;font-family:"Archivo",Inter,sans-serif;font-weight:800;font-size:24px;line-height:1.05;color:#fff;letter-spacing:-.01em}
-  .stat span{display:block;margin-top:5px;font-size:11.5px;line-height:1.45;color:var(--navy-dim)}
-
-  /* ---------- Icon band ---------- */
-  .iconband{background:var(--band);border-bottom:1px solid var(--line)}
-  .iconband-inner{max-width:1080px;margin:0 auto;padding:36px 24px 40px}
-  .icon-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  @media(max-width:860px){.icon-grid{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:460px){.icon-grid{grid-template-columns:1fr}}
-  .icon-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 20px;box-shadow:var(--shadow-sm);transition:border-color .22s,box-shadow .22s,transform .22s}
-  .icon-card:hover{border-color:var(--line-strong);box-shadow:var(--shadow-md);transform:translateY(-2px)}
-  .icon-card svg{width:46px;height:46px;display:block;color:var(--ink)}
-  .icon-card h3{font-family:"Archivo",Inter,sans-serif;font-weight:700;font-size:15px;letter-spacing:-.01em;margin:14px 0 0;color:var(--ink)}
-  .icon-card p{font-size:13px;line-height:1.55;color:var(--muted);margin:5px 0 0}
 
   /* ---------- Sections ---------- */
-  section{padding:58px 0 6px}
+  section{padding:60px 0 6px}
   .sec-label{display:flex;align-items:baseline;gap:16px;margin-bottom:10px}
   .sec-num{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:600;color:var(--coral-strong);letter-spacing:.08em}
   .sec-label h2{font-family:"Archivo",Inter,sans-serif;font-weight:800;font-size:clamp(24px,3.4vw,32px);letter-spacing:-.015em;margin:0;line-height:1.1;color:var(--ink)}
@@ -313,7 +280,6 @@
   .btn:hover{transform:translateY(-1px);border-color:rgba(63,224,197,.5)}
   .btn-light{background:var(--coral);color:#fff;border-color:var(--coral)}
   .btn-light:hover{background:#ff8266}
-  .cta-note{font-size:12px!important;color:var(--navy-dim)!important;opacity:.75;margin-top:14px!important}
   .cta-box{border:1px solid var(--navy-line);background:rgba(255,255,255,.04);border-radius:16px;padding:20px}
   .cta-box .box-label{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--navy-dim)}
   .cta-box ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:11px;font-size:13.5px;line-height:1.55}
@@ -330,7 +296,7 @@
   .reveal.armed.visible{transform:none}
   @media (prefers-reduced-motion: reduce){
     .reveal.armed{transform:none;transition:none}
-    .card:hover,.strength:hover,.role:hover,.edu:hover,.icon-card:hover,.chip:hover,.btn:hover{transform:none}
+    .card:hover,.strength:hover,.role:hover,.edu:hover,.chip:hover,.btn:hover{transform:none}
     html{scroll-behavior:auto}
   }
 </style>
@@ -348,12 +314,8 @@
     </a>
     <nav aria-label="Sections">
       <a href="#skills">Skills</a>
-      <a href="#case-study">Case Study</a>
-      <a href="#sql-project">SQL Project</a>
-      <a href="#summary">Summary</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
       <a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </div>
@@ -394,109 +356,35 @@
       <circle cx="448" cy="216" r="86" stroke="#ff6a4d" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="4 7" fill="none"/>
     </svg>
     <div class="hero-inner">
-      <p class="hero-eyebrow">Portfolio</p>
-      <div class="hero-grid">
-        <div>
-          <h1 class="name">ISRAEL<br>OLUWATONA</h1>
-          <p class="pill-status"><span class="dot-live"></span> Open to entry-level cybersecurity roles · Winder, GA</p>
-          <p class="role-line">Entry-level <strong>Cybersecurity Analyst</strong> — Merit America trainee, Google Cybersecurity Professional Certificate (expected 01/2027)</p>
-          <p class="hero-sum">Entry-level Cybersecurity Analyst with <strong>1.5+ years of experience in high-volume, fast-paced operational environments</strong>. Currently completing the Google Cybersecurity Professional Certificate, with working knowledge of Python, Linux, and SQL, and hands-on exposure to Splunk, Wireshark, tcpdump, and Suricata. Seeking an entry-level cybersecurity role where strong problem-solving and communication skills can be applied to help protect organizational systems and data.</p>
-          <div class="contact-row">
-            <a class="chip primary" href="mailto:Oluwatonai@gmail.com">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-              Oluwatonai@gmail.com
-            </a>
-            <a class="chip" href="https://www.linkedin.com" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
-              LinkedIn
-            </a>
-            <span class="chip" aria-label="Location: Winder, GA">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              Winder, GA
-            </span>
-          </div>
-        </div>
-
-        <div class="hero-side">
-          <div class="term" aria-label="Tools snapshot">
-            <div class="term-head"><span class="d" style="background:#ff6a4d"></span><span class="d" style="background:#fbbf24"></span><span class="d" style="background:#3fe0c5"></span><span class="file">israel@portfolio: ~/skills</span></div>
-            <div class="term-body">
-              <div><span class="p">$</span> whoami <span class="dim">— entry-level cybersecurity analyst</span></div>
-              <div><span class="p">$</span> ls tools/ <span class="dim">→ Linux · Windows · SQL · Python · Splunk · Wireshark · tcpdump · Suricata</span></div>
-              <div><span class="p">$</span> cat status.txt <span class="dim">→ Google Cybersecurity Professional Certificate — Expected 01/2027</span></div>
-              <div><span class="p">$</span> <span id="typed"></span><span class="cursor" aria-hidden="true"></span></div>
-            </div>
-          </div>
-          <div class="stats">
-            <div class="stat"><b>300+</b><span>returned units processed per shift at Amazon</span></div>
-            <div class="stat"><b>Jan 2027</b><span>Google Cybersecurity Certificate completion (Merit America)</span></div>
-            <div class="stat"><b>5</b><span>NIST CSF functions applied in the incident report case study</span></div>
-            <div class="stat"><b>20–25 hrs</b><span>of cybersecurity coursework sustained weekly</span></div>
-          </div>
+      <div class="hero-copy">
+        <p class="hero-eyebrow">Portfolio</p>
+        <h1 class="name">ISRAEL<br>OLUWATONA</h1>
+        <p class="pill-status"><span class="dot-live"></span> Open to entry-level cybersecurity roles · Winder, GA</p>
+        <p class="role-line">Entry-level <strong>Cybersecurity Analyst</strong> — Merit America trainee, Google Cybersecurity Certificate (expected Jan 2027)</p>
+        <p class="hero-sum">Hands-on with <strong>Linux, SQL, Python, Splunk, Wireshark, tcpdump, and Suricata</strong> — plus 1.5+ years of high-volume operational work at Amazon.</p>
+        <div class="contact-row">
+          <a class="chip primary" href="mailto:Oluwatonai@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            Oluwatonai@gmail.com
+          </a>
+          <a class="chip" href="https://www.linkedin.com/in/Israeloluwatona" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            LinkedIn
+          </a>
+          <span class="chip" aria-label="Location: Winder, GA">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Winder, GA
+          </span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ICON BAND -->
-  <div class="iconband">
-    <div class="iconband-inner">
-      <div class="icon-grid">
-        <article class="icon-card reveal">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M13 32h21a7 7 0 0 0 1.2-13.9A10.5 10.5 0 0 0 15.3 20 6.8 6.8 0 0 0 13 32Z"/>
-            <path d="M24 27l5.5 1.8v3.4c0 3.4-2.3 5.5-5.5 6.8-3.2-1.3-5.5-3.4-5.5-6.8v-3.4L24 27Z" stroke="#ff6a4d" fill="#ffe9e2"/>
-            <path d="M21.8 33.2l1.8 1.8 3-3.2" stroke="#ff6a4d"/>
-          </svg>
-          <h3>Network Security</h3>
-          <p>NDR, firewalls, and IDS/IPS — Suricata, Wireshark, tcpdump</p>
-        </article>
-        <article class="icon-card reveal">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="24" cy="24" r="13"/>
-            <path d="M24 5v7M24 36v7M5 24h7M36 24h7"/>
-            <ellipse cx="24" cy="26" rx="4.6" ry="6.4" stroke="#ff6a4d" fill="#ffe9e2"/>
-            <path d="M21 21.5 18 17M27 21.5 30 17M24 19.6v-3M19.8 26h-4M28.2 26h4M20.5 31.5 17 35M27.5 31.5 31 35" stroke="#ff6a4d"/>
-          </svg>
-          <h3>Threat &amp; Log Analysis</h3>
-          <p>Alert triage and log review with Splunk and IDS/IPS tooling</p>
-        </article>
-        <article class="icon-card reveal">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="13" y="7" width="22" height="34" rx="3"/>
-            <path d="M19 7.5V5.8A2.3 2.3 0 0 1 21.3 3.5h5.4A2.3 2.3 0 0 1 29 5.8v1.7"/>
-            <rect x="18" y="20" width="12" height="9.5" rx="2" stroke="#ff6a4d" fill="#ffe9e2"/>
-            <path d="M21 20v-2.4a3 3 0 0 1 6 0V20" stroke="#ff6a4d"/>
-            <circle cx="24" cy="24.6" r="1.4" fill="#ff6a4d" stroke="none"/>
-            <path d="M24 25.8v1.4" stroke="#ff6a4d"/>
-            <path d="M18 35.5h12"/>
-          </svg>
-          <h3>Frameworks &amp; Controls</h3>
-          <p>NIST CSF and ISO 27001 — Identify, Protect, Detect, Respond, Recover</p>
-        </article>
-        <article class="icon-card reveal">
-          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="17" cy="17" r="5.5"/>
-            <path d="M5.5 35c1-6 5.4-9.4 11.5-9.4 3.4 0 6.3 1.1 8.3 3.2"/>
-            <circle cx="33.5" cy="13.5" r="4.2"/>
-            <path d="M30 25.6c1.9-1.2 4.2-1.9 6.8-1.9 4.9 0 8.4 2.7 9.4 7.5" stroke-opacity=".55"/>
-            <g stroke="#ff6a4d">
-              <circle cx="36" cy="33" r="4.6" fill="#ffe9e2"/>
-              <path d="M36 25.9v3M36 37.1v3M28.9 33h3M40.1 33h3M31 28l2.1 2.1M41 28l-2.1 2.1M31 38l2.1-2.1M41 38l-2.1-2.1"/>
-            </g>
-          </svg>
-          <h3>Security Operations</h3>
-          <p>Incident handling and SOC fundamentals from hands-on coursework</p>
-        </article>
-      </div>
-    </div>
-  </div>
-
   <div class="wrap">
 
-  <!-- RELEVANT SKILLS & EXPERTISE -->
+  <!-- SKILLS -->
   <section id="skills">
-    <div class="sec-label"><span class="sec-num">01</span><h2>Relevant Skills &amp; Expertise</h2><span class="feat-tag">Featured</span></div>
+    <div class="sec-label"><span class="sec-num">01</span><h2>Skills</h2></div>
     <div class="sec-rule"></div>
 
     <div class="skills-grid">
@@ -525,8 +413,15 @@
 
       <article class="card skill-group reveal">
         <h3><span class="dot"></span> How this maps to the work</h3>
-        <p class="skill-note">Same toolset named on the résumé — Linux and Windows fundamentals, log analysis with Splunk, packet analysis with Wireshark/tcpdump, and IDS concepts with Suricata, covered in Merit America coursework and in the completed and planned TryHackMe labs below.</p>
+        <p class="skill-note">Same toolset as the résumé — Linux and Windows fundamentals, Splunk log analysis, Wireshark/tcpdump packet analysis, Suricata IDS concepts.</p>
       </article>
+    </div>
+
+    <div class="strengths" aria-label="Strengths">
+      <div class="strength reveal"><b>Problem-Solving</b><span>Break complex issues into clear steps</span></div>
+      <div class="strength reveal"><b>Collaboration</b><span>Coordinate across teams and shifts</span></div>
+      <div class="strength reveal"><b>Attention to Detail</b><span>300+ units per shift, accurately tracked</span></div>
+      <div class="strength reveal"><b>Calmness Under Pressure</b><span>Steady in high-volume, fast-paced settings</span></div>
     </div>
   </section>
 
@@ -534,27 +429,27 @@
   <section id="case-study">
     <div class="sec-label"><span class="sec-num">02</span><h2>Incident Report Case Study</h2><span class="feat-tag">Featured</span></div>
     <div class="sec-rule"></div>
-    <p class="sec-intro">A coursework incident report written up as a full case study, mapped end to end against the NIST Cybersecurity Framework. Tap the case study to expand the complete write-up.</p>
+    <p class="sec-intro">Coursework incident report, mapped to the NIST Cybersecurity Framework.</p>
 
     <div class="project featured open reveal">
       <button class="project-head" aria-expanded="true">
         <div>
           <h3>Incident Report Analysis — ICMP Flood DDoS</h3>
-          <p>A network-wide outage traced to a distributed denial-of-service attack, documented end to end against the NIST Cybersecurity Framework</p>
+          <p>A network-wide outage traced to a distributed denial-of-service attack, documented against the NIST Cybersecurity Framework</p>
           <div class="project-meta"><span class="pill case">Case Study</span><span class="pill accent">NIST CSF</span><span class="pill">DDoS / ICMP Flood</span><span class="pill">Firewall</span><span class="pill">IDS/IPS</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p class="case-summary"><strong>Summary:</strong> The company experienced a security event when all network services suddenly stopped responding. The cybersecurity team found the disruption was caused by a distributed denial-of-service (DDoS) attack through a flood of incoming ICMP packets. The team responded by blocking the attack and stopping all non-critical network services, so that critical network services could be restored.</p>
+        <p class="case-summary"><strong>Summary:</strong> All network services stopped responding. The cause: a distributed denial-of-service attack — a flood of incoming ICMP packets. The team blocked the attack, stopped non-critical services, and restored critical services.</p>
         <div class="csf">
           <div class="csf-head">NIST Cybersecurity Framework — function by function</div>
-          <div class="csf-row"><span class="csf-fn">Identify</span><p>A malicious actor or actors targeted the company with an ICMP flood attack. The entire internal network was affected. All critical network resources needed to be secured and restored to a functioning state.</p></div>
-          <div class="csf-row"><span class="csf-fn">Protect</span><p>The cybersecurity team implemented a new firewall rule to limit the rate of incoming ICMP packets and an IDS/IPS system to filter out some ICMP traffic based on suspicious characteristics.</p></div>
-          <div class="csf-row"><span class="csf-fn">Detect</span><p>The cybersecurity team configured source IP address verification on the firewall to check for spoofed IP addresses on incoming ICMP packets and implemented network monitoring software to detect abnormal traffic patterns.</p></div>
-          <div class="csf-row"><span class="csf-fn">Respond</span><p>For future security events, the cybersecurity team will isolate affected systems to prevent further disruption to the network. They will attempt to restore any critical systems and services that were disrupted by the event. Then, the team will analyze network logs to check for suspicious and abnormal activity. The team will also report all incidents to upper management and appropriate legal authorities, if applicable.</p></div>
-          <div class="csf-row"><span class="csf-fn">Recover</span><p>To recover from a DDoS attack by ICMP flooding, access to network services needs to be restored to a normal functioning state. In the future, external ICMP flood attacks can be blocked at the firewall. Then, all non-critical network services should be stopped to reduce internal network traffic. Next, critical network services should be restored first. Finally, once the flood of ICMP packets has timed out, all non-critical network systems and services can be brought back online.</p></div>
+          <div class="csf-row"><span class="csf-fn">Identify</span><p>An ICMP flood DDoS took the whole internal network down. Every critical resource had to be secured and restored.</p></div>
+          <div class="csf-row"><span class="csf-fn">Protect</span><p>New firewall rule to rate-limit incoming ICMP, plus IDS/IPS filtering on suspicious ICMP characteristics.</p></div>
+          <div class="csf-row"><span class="csf-fn">Detect</span><p>Source IP verification on the firewall to catch spoofed addresses, and network monitoring for abnormal traffic patterns.</p></div>
+          <div class="csf-row"><span class="csf-fn">Respond</span><p>Isolate affected systems, restore critical services first, review the logs, and report to management and legal authorities where applicable.</p></div>
+          <div class="csf-row"><span class="csf-fn">Recover</span><p>Block external ICMP floods at the firewall, stop non-critical services, restore critical services first, then bring the rest back once the flood times out.</p></div>
         </div>
-        <p class="case-note">Incident report write-up from the Google Cybersecurity Professional Certificate coursework — applying the NIST CSF functions (Identify, Protect, Detect, Respond, Recover) to a coursework incident scenario.</p>
+        <p class="case-note">Incident report from the Google Cybersecurity Professional Certificate coursework.</p>
       </div>
     </div>
 
@@ -564,108 +459,89 @@
   <section id="sql-project">
     <div class="sec-label"><span class="sec-num">03</span><h2>Apply Filters to SQL Queries</h2><span class="feat-tag">Completed Project</span></div>
     <div class="sec-rule"></div>
-    <p class="sec-intro">A completed portfolio document from the Google Cybersecurity Professional Certificate — investigating login attempts and employee machines with SQL filters. Tap the project to expand all six queries and how each one works.</p>
+    <p class="sec-intro">Six filtered investigations on the log_in_attempts and employees tables.</p>
 
     <div class="card sql-doc-bar reveal">
       <div>
         <h3>Full portfolio document</h3>
-        <p>“Apply Filters to SQL Queries” — project description, the six queries with explanations, and summary, ready to share with employers and recruiters.</p>
+        <p>“Apply Filters to SQL Queries” — project description, the six queries with explanations, and summary.</p>
       </div>
       <a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">Open the document ↗</a>
     </div>
 
-    <div class="project open reveal">
-      <button class="project-head" aria-expanded="true">
+    <div class="project reveal">
+      <button class="project-head" aria-expanded="false">
         <div>
           <h3>SQL Investigation — Login Attempts &amp; Employee Machines</h3>
-          <p>Using AND, OR, NOT, and LIKE to pull exactly the records each part of the investigation needed from the log_in_attempts and employees tables</p>
+          <p>AND, OR, NOT, and LIKE filters on the log_in_attempts and employees tables</p>
           <div class="project-meta"><span class="pill case">Completed</span><span class="pill accent">SQL</span><span class="pill">AND · OR · NOT</span><span class="pill">LIKE / Pattern Matching</span><span class="pill">Google Cybersecurity Certificate</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p><strong>Project description:</strong> As a security professional at a large organization, I investigated potential security issues involving login attempts and employee machines. Using SQL filters — AND, OR, NOT, and LIKE — I queried the log_in_attempts and employees tables to pull exactly the records each investigation needed. This project shows the six queries I ran and explains how each one works.</p>
+        <p><strong>Project description:</strong> As a security professional at a large organization, I investigated login attempts and employee machines using SQL filters — AND, OR, NOT, and LIKE — on the log_in_attempts and employees tables.</p>
 
         <div class="query-list">
           <article class="query-item">
             <h4><span>QUERY 1</span>Retrieve after hours failed login attempts</h4>
             <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> log_in_attempts <span class="kw">WHERE</span> login_time &gt; '18:00' <span class="kw">AND</span> success = 0;</div>
-            <p>This finds failed logins that happened after business hours. AND means both conditions must be true: login_time later than 18:00, and success equal to 0 (a failed login). Filtering on time and success together narrows the results to the suspicious after-hours failures worth investigating.</p>
+            <p>Failed logins after 18:00 — AND means both conditions must be true.</p>
           </article>
 
           <article class="query-item">
             <h4><span>QUERY 2</span>Retrieve login attempts on specific dates</h4>
             <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> log_in_attempts <span class="kw">WHERE</span> login_date = '2022-05-09' <span class="kw">OR</span> login_date = '2022-05-08';</div>
-            <p>This pulls all login attempts from 2022-05-09 — the day of the suspicious event — and the day before. OR returns a row when either condition is true, so both days come back in one result set. Both conditions are written out in full because SQL needs the column name on each side.</p>
+            <p>Attempts from May 8–9, 2022 — OR returns a row when either date matches.</p>
           </article>
 
           <article class="query-item">
             <h4><span>QUERY 3</span>Retrieve login attempts outside of Mexico</h4>
             <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> log_in_attempts <span class="kw">WHERE NOT</span> country <span class="kw">LIKE</span> 'MEX%';</div>
-            <p>This returns login attempts from everywhere except Mexico. The country column stores Mexico two ways — 'MEX' and 'MEXICO' — so LIKE with the pattern 'MEX%', where % matches any characters after MEX, catches both. NOT flips the match and excludes every row starting with MEX.</p>
+            <p>Attempts from outside Mexico — LIKE 'MEX%' catches both 'MEX' and 'MEXICO'; NOT excludes them.</p>
           </article>
 
           <article class="query-item">
             <h4><span>QUERY 4</span>Retrieve employees in Marketing — East building</h4>
             <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> employees <span class="kw">WHERE</span> department = 'Marketing' <span class="kw">AND</span> office <span class="kw">LIKE</span> 'East%';</div>
-            <p>This finds Marketing employees whose offices are in the East building (offices like East-170 or East-320), so their machines could be updated. AND requires both conditions: department must equal 'Marketing' and the office must start with 'East'. The 'East%' pattern catches every East office regardless of room number.</p>
+            <p>Marketing staff in the East building — department must be Marketing and the office must start with 'East'.</p>
           </article>
 
           <article class="query-item">
             <h4><span>QUERY 5</span>Retrieve employees in Finance or Sales</h4>
             <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> employees <span class="kw">WHERE</span> department = 'Finance' <span class="kw">OR</span> department = 'Sales';</div>
-            <p>This pulls employees from either the Finance or the Sales department for a different security update. OR returns a row when at least one condition is true. Both conditions are written out completely — department = … on each side — because SQL can't guess the column from just one side.</p>
+            <p>Finance or Sales staff — OR returns a row when either department matches.</p>
           </article>
 
           <article class="query-item">
             <h4><span>QUERY 6</span>Retrieve all employees not in IT</h4>
             <div class="query-code"><span class="kw">SELECT</span> * <span class="kw">FROM</span> employees <span class="kw">WHERE NOT</span> department = 'Information Technology';</div>
-            <p>This returns every employee except those in the Information Technology department, since IT already had this update. NOT negates the condition, so all rows where the department is anything other than 'Information Technology' come back.</p>
+            <p>Everyone except IT — NOT excludes the Information Technology department.</p>
           </article>
         </div>
 
         <div class="sql-summary">
           <strong>Summary</strong>
-          <p>Across these six queries, I used AND to combine conditions, OR to include multiple values, NOT to exclude data, and LIKE with % to match patterns in text. Filtering by dates and times focused the investigation on the after-hours and event-day windows that mattered, and pattern matching handled real-world values like 'MEX' versus 'MEXICO'. Together, these filters turned two large tables into precise, investigation-ready answers.</p>
+          <p>AND combines, OR includes, NOT excludes, LIKE matches patterns. The filters turned two large tables into precise, investigation-ready answers.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PROFESSIONAL SUMMARY -->
-  <section id="summary">
-    <div class="sec-label"><span class="sec-num">04</span><h2>Professional Summary</h2></div>
-    <div class="sec-rule"></div>
-    <p class="sec-intro" style="font-size:16px;color:var(--ink-2);max-width:78ch">Entry-level Cybersecurity Analyst with <strong>1.5+ years of experience in high-volume, fast-paced operational environments</strong>. Currently completing the Google Cybersecurity Professional Certificate, with working knowledge of Python, Linux, and SQL, and hands-on exposure to Splunk, Wireshark, tcpdump, and Suricata. Seeking an entry-level cybersecurity role where strong problem-solving and communication skills can be applied to help protect organizational systems and data.</p>
-    <div class="strengths" aria-label="Strengths">
-      <div class="strength reveal"><b>Problem-Solving</b><span>Break complex issues into clear steps</span></div>
-      <div class="strength reveal"><b>Collaboration</b><span>Coordinate across teams and shifts</span></div>
-      <div class="strength reveal"><b>Attention to Detail</b><span>300+ units per shift, accurately tracked</span></div>
-      <div class="strength reveal"><b>Calmness Under Pressure</b><span>Steady in high-volume, fast-paced settings</span></div>
-    </div>
-  </section>
-
   <!-- CYBERSECURITY PROJECTS -->
   <section id="projects">
-    <div class="sec-label"><span class="sec-num">05</span><h2>Cybersecurity Projects</h2></div>
+    <div class="sec-label"><span class="sec-num">04</span><h2>Projects</h2></div>
     <div class="sec-rule"></div>
-    <p class="sec-intro">Completed coursework projects from the Google Cybersecurity Professional Certificate, followed by TryHackMe labs — completed labs and planned labs are labeled separately. Tap an item to expand the details.</p>
+    <p class="sec-intro">Coursework from the Google Cybersecurity Professional Certificate, then TryHackMe labs. Tap an item to expand it.</p>
 
     <div class="project reveal">
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>SQL Security Investigation — Apply Filters to SQL Queries</h3>
-          <p>Investigated login activity in MariaDB using AND, OR, NOT, and LIKE filters on the log_in_attempts and employees tables</p>
+          <p>Login activity in MariaDB, filtered with AND, OR, NOT, and LIKE</p>
           <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">SQL · MariaDB</span><span class="pill">AND · OR · NOT · LIKE</span><span class="pill">Google Cybersecurity Certificate</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Coursework project from the Google Cybersecurity Professional Certificate. I queried the <strong>log_in_attempts</strong> and <strong>employees</strong> tables in MariaDB using AND, OR, NOT, and LIKE filters to investigate login activity and identify employees whose machines needed security updates. Each query is documented in the full SQL project above — what it does, how it works, and what it returned.</p>
-        <ul class="detail-list">
-          <li><strong>Failed logins after business hours:</strong> filtered for failed logins after 18:00 to isolate after-hours activity.</li>
-          <li><strong>Logins on specific dates:</strong> pulled login attempts for the dates under investigation.</li>
-          <li><strong>Logins outside Mexico:</strong> used NOT with LIKE to return logins originating outside Mexico, handling both “MEX” and “MEXICO” values.</li>
-          <li><strong>Employees needing updates:</strong> filtered employees by department and office to identify who needed machine security updates.</li>
-        </ul>
+        <p>I queried the <strong>log_in_attempts</strong> and <strong>employees</strong> tables in MariaDB to investigate login activity and find employees whose machines needed security updates.</p>
         <p><a class="journal-link" href="#sql-project">See the full SQL project with all six queries ↑</a></p>
       </div>
     </div>
@@ -674,21 +550,21 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>Vulnerability Assessment Report — Public Database Server</h3>
-          <p>Assessed the access controls of a public MySQL database server and scored three threats using NIST SP 800-30 Rev. 1</p>
+          <p>Access controls of a public MySQL database server, scored with NIST SP 800-30 Rev. 1</p>
           <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">Vulnerability Assessment</span><span class="pill">NIST SP 800-30 Rev. 1</span><span class="pill">MySQL · Linux</span><span class="pill">Google Cybersecurity Certificate</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Coursework from the Google Cybersecurity Professional Certificate. A vulnerability assessment of a public database server, focused on its current access controls over a three-month assessment period, with risk analysis guided by <strong>NIST SP 800-30 Rev. 1</strong>.</p>
+        <p>A vulnerability assessment of a public database server over a three-month period (June–August), focused on its current access controls, with risk analysis guided by <strong>NIST SP 800-30 Rev. 1</strong>.</p>
 
         <p class="detail-label">System Description</p>
-        <p style="margin-top:8px">The server hardware consists of a powerful CPU processor and 128GB of memory. It runs on the latest version of the Linux operating system and hosts a MySQL database management system. It is configured with a stable network connection using IPv4 addresses and interacts with other servers on the network. Security measures include SSL/TLS encrypted connections.</p>
+        <p style="margin-top:8px">Powerful CPU, 128GB memory, latest Linux, MySQL database, IPv4 networking, SSL/TLS encrypted connections.</p>
 
         <p class="detail-label">Scope</p>
-        <p style="margin-top:8px">The scope of this vulnerability assessment relates to the current access controls of the system. The assessment covers a period of three months, from June to August. NIST SP 800-30 Rev. 1 is used to guide the risk analysis of the information system.</p>
+        <p style="margin-top:8px">Current access controls of the system, assessed June–August.</p>
 
         <p class="detail-label">Purpose</p>
-        <p style="margin-top:8px">The database is valuable because employees use it every day to pull data and find customers. It needs to be secure to keep out threat actors who may try to take over the database through malicious attempts. If it were disabled, employees would be unable to access the data, work would stop, and customers could not be served properly. This assessment identifies the vulnerabilities in the database, how it can be accessed, and how it can be protected.</p>
+        <p style="margin-top:8px">Employees use this database every day to pull data and find customers. If it were disabled, work would stop and customers could not be served.</p>
 
         <p class="detail-label">Risk Assessment</p>
         <table class="proj-table">
@@ -699,18 +575,14 @@
             <tr><td>Employee</td><td>Alter or delete critical information</td><td class="score">1</td><td class="score">3</td><td class="score">3</td></tr>
           </tbody>
         </table>
-        <p style="font-size:13px;color:var(--muted)">L = Likelihood, S = Severity, Risk = Likelihood × Severity. Each threat event is paired with a threat source that could realistically carry it out.</p>
-
-        <p class="detail-label">Approach</p>
-        <p style="margin-top:8px">Risks considered the data storage and management methods of the business. The likelihood of a threat occurrence and the impact of these potential events were weighed against the risks to day-to-day operational needs. I chose these three threats because they are the most severe. They are the most severe because they can shut down the database and also expose customer PII. They matter to the business because integrity must be upheld.</p>
+        <p style="font-size:13px;color:var(--muted)">L = Likelihood, S = Severity, Risk = Likelihood × Severity.</p>
 
         <p class="detail-label">Remediation Strategy</p>
-        <p style="margin-top:8px">Implementation of authentication, authorization, and auditing mechanisms to ensure that only authorized users access the database server. This includes using strong passwords, role-based access controls, and multi-factor authentication to limit user privileges. Encryption of data in motion using TLS instead of SSL. IP allow-listing for corporate offices to prevent unauthorized access. Remote staff worldwide need private remote access, so only authorized accounts can reach the database and threat actors are kept out.</p>
         <ul class="detail-list">
-          <li><strong>Authentication &amp; authorization:</strong> strong passwords, role-based access controls, and multi-factor authentication to limit user privileges.</li>
-          <li><strong>Auditing:</strong> authentication, authorization, and auditing mechanisms so only authorized users can access the database server.</li>
+          <li><strong>Authentication &amp; authorization:</strong> strong passwords, role-based access controls, and multi-factor authentication.</li>
+          <li><strong>Auditing:</strong> authentication, authorization, and auditing so only authorized users can access the database server.</li>
           <li><strong>Encryption in transit:</strong> TLS instead of SSL for data in motion.</li>
-          <li><strong>Network access:</strong> IP allow-listing for corporate offices, plus private remote access for remote staff worldwide so only authorized accounts can reach the database.</li>
+          <li><strong>Network access:</strong> IP allow-listing for corporate offices, plus private remote access for remote staff worldwide.</li>
         </ul>
       </div>
     </div>
@@ -719,27 +591,27 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>Home Asset Inventory</h3>
-          <p>Identified home assets and classified each one by access, ownership, location, and sensitivity</p>
+          <p>Home assets classified by access, ownership, location, and sensitivity</p>
           <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">Asset Management</span><span class="pill">Sensitivity Classification</span><span class="pill">Google Cybersecurity Certificate</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Coursework from the Google Cybersecurity Professional Certificate, completed from my own answers. An asset identification and sensitivity classification exercise: for each home asset, I recorded how often it is accessed, who owns it, where it is used, what information it holds, and the sensitivity classification that follows from that.</p>
+        <p>For each home asset, I recorded how often it is accessed, who owns it, where it is used, what information it holds, and the sensitivity classification that follows.</p>
         <div class="asset-list">
           <article class="asset-item">
             <h5>External hard drive</h5>
             <div class="project-meta"><span class="pill">Occasional access</span><span class="pill">Owner: Homeowner</span><span class="pill">On-premises</span><span class="pill accent">Confidential</span></div>
-            <p>Contains music and movies. Classified <strong>Confidential</strong>.</p>
+            <p>Music and movies.</p>
           </article>
           <article class="asset-item">
             <h5>Streaming media player</h5>
             <div class="project-meta"><span class="pill">Continuous access</span><span class="pill">Owner: Homeowner</span><span class="pill">On-premises</span><span class="pill accent">Internal-only</span></div>
-            <p>Payment card information is stored on it for movie rentals. Classified <strong>Internal-only</strong>.</p>
+            <p>Stores payment card information for movie rentals.</p>
           </article>
           <article class="asset-item">
             <h5>Portable game console</h5>
             <div class="project-meta"><span class="pill">Occasional access</span><span class="pill">Owner: Friend</span><span class="pill">On- and off-premises</span><span class="pill accent">Internal-only</span></div>
-            <p>Has a camera and microphone. Classified <strong>Internal-only</strong>.</p>
+            <p>Has a camera and microphone.</p>
           </article>
         </div>
       </div>
@@ -749,12 +621,12 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>Risk Register — Coastal Bank Scenario</h3>
-          <p>Scored five risks to the asset Funds using Likelihood × Severity</p>
+          <p>Five risks to the asset Funds, scored Likelihood × Severity</p>
           <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">Risk Assessment</span><span class="pill">Likelihood × Severity</span><span class="pill">Google Cybersecurity Certificate</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Coursework from the Google Cybersecurity Professional Certificate. A risk assessment for the asset <strong>Funds</strong> in a coastal bank scenario, scored with my own ratings using <strong>Risk score = Likelihood × Severity</strong>.</p>
+        <p>Risk assessment for the asset <strong>Funds</strong> in a coastal bank scenario, using <strong>Risk score = Likelihood × Severity</strong>.</p>
         <table class="proj-table">
           <thead><tr><th scope="col">Risk</th><th scope="col">Likelihood × Severity</th><th scope="col" class="score-h">Risk score</th></tr></thead>
           <tbody>
@@ -765,7 +637,7 @@
             <tr><td>Supply chain disruption</td><td>1 × 3</td><td class="score">3</td></tr>
           </tbody>
         </table>
-        <p>Supply chain disruption was scored at a likelihood of 1 (revised from 2) because hurricanes in the scenario were described as occurring every few years. Business email compromise and a financial records leak came out as the highest risks, both scoring 9.</p>
+        <p>Business email compromise and a financial records leak scored highest at 9. Supply chain disruption scored 1 for likelihood — hurricanes in the scenario occur every few years.</p>
       </div>
     </div>
 
@@ -773,23 +645,22 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>Access Control Worksheet — Payroll Incident</h3>
-          <p>Matched an event log entry to a former contractor and identified why his access was never removed</p>
+          <p>Matched a log entry to a former contractor whose access was never removed</p>
           <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">Access Control</span><span class="pill">Least Privilege</span><span class="pill">Google Cybersecurity Certificate</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Course activity from the Google Cybersecurity Professional Certificate. Working from an event log and an employee directory for a payroll incident, I identified who was behind a suspicious login and what access-control failures made it possible.</p>
         <p class="detail-label">Finding</p>
-        <p style="margin-top:8px">The event log user <strong>Legal\Administrator</strong> was matched — by IP address <strong>152.207.255.255</strong> and the exact time <strong>8:29:57 AM on 10/03/2023</strong> — to <strong>Robert Taylor Jr.</strong>, a Legal attorney and contractor whose contract had ended on <strong>12/27/2019</strong>.</p>
+        <p style="margin-top:8px">The log user <strong>Legal\Administrator</strong> matched — by IP <strong>152.207.255.255</strong> and time <strong>8:29:57 AM on 10/03/2023</strong> — to <strong>Robert Taylor Jr.</strong>, a Legal attorney and contractor whose contract ended <strong>12/27/2019</strong>.</p>
         <p class="detail-label">Issues identified</p>
         <ul class="detail-list">
           <li>His access was never revoked after his contract ended.</li>
-          <li>Everyone in the directory was listed with Admin authorization, regardless of role.</li>
+          <li>Everyone in the directory had Admin authorization, regardless of role.</li>
         </ul>
         <p class="detail-label">Recommendations</p>
         <ul class="detail-list">
-          <li>Revoke or deactivate access on the contract end date, with a set procedure for doing so and regular access audits.</li>
-          <li>Apply role-based access control and least privilege, so authorization matches each person’s actual role.</li>
+          <li>Revoke access on the contract end date, with a set procedure and regular access audits.</li>
+          <li>Role-based access control and least privilege, so authorization matches each person's actual role.</li>
         </ul>
       </div>
     </div>
@@ -798,12 +669,12 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>Linux Fundamentals 1, 2 &amp; 3</h3>
-          <p>Completed — navigating directories and files, adjusting permissions, analyzing logs, and using common utilities</p>
+          <p>Completed — directories and files, permissions, logs, common utilities</p>
           <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">TryHackMe</span><span class="pill">Linux</span><span class="pill">Permissions</span><span class="pill">Logs</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Completed TryHackMe labs covering day-to-day Linux fluency — navigating directories and files, adjusting permissions, analyzing logs, and using common utilities — supporting the Linux named under Tools/Languages on the résumé.</p>
+        <p>Completed TryHackMe labs — day-to-day Linux fluency: navigating directories and files, adjusting permissions, analyzing logs, using common utilities.</p>
       </div>
     </div>
 
@@ -811,12 +682,12 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>Windows Fundamentals 1, 2 &amp; 3</h3>
-          <p>Completed — file systems (FAT/NTFS), UAC, the registry, firewall, and system configuration</p>
+          <p>Completed — file systems (FAT/NTFS), UAC, registry, firewall, system configuration</p>
           <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">TryHackMe</span><span class="pill">Windows</span><span class="pill">Registry</span><span class="pill">Firewall</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Completed TryHackMe labs covering Windows file systems (FAT/NTFS), UAC, the registry, firewall, and system configuration — supporting the Windows named under Tools/Languages on the résumé.</p>
+        <p>Completed TryHackMe labs — Windows file systems (FAT/NTFS), UAC, registry, firewall, and system configuration.</p>
       </div>
     </div>
 
@@ -829,7 +700,7 @@
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Completed TryHackMe lab covering networking fundamentals — core concepts and protocols that underpin network security work, including the packet analysis and hardening topics in my Security+ study.</p>
+        <p>Completed TryHackMe lab — core networking concepts and protocols behind network security work.</p>
       </div>
     </div>
 
@@ -842,7 +713,7 @@
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Completed TryHackMe lab covering how computers work — the hardware and operating-system foundations behind the Linux and Windows labs above.</p>
+        <p>Completed TryHackMe lab — the hardware and operating-system foundations behind the Linux and Windows labs.</p>
       </div>
     </div>
 
@@ -850,17 +721,17 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>Wireshark — Analyze Your First Packet</h3>
-          <p>Completed — filtered a packet capture and dissected packets layer by layer in Wireshark, scoring 100% on the activity</p>
+          <p>Completed — filtered a packet capture and dissected packets layer by layer, scoring 100%</p>
           <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">Wireshark</span><span class="pill">Packet Analysis</span><span class="pill">Display Filters</span><span class="pill">Google Cybersecurity Certificate</span><span class="pill">Score: 100%</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Completed activity from the Google Cybersecurity Professional Certificate — “Analyze your first packet with Wireshark” (Google Skills), finished with a perfect score of 100%. Hands-on packet analysis in Wireshark: working from a real capture, filtering traffic down to the packets that mattered and reading each protocol layer in the packet details.</p>
+        <p>Google Cybersecurity Professional Certificate activity — “Analyze your first packet with Wireshark” (Google Skills), finished with a perfect score of 100%.</p>
         <ul class="detail-list">
-          <li><strong>Display filters:</strong> filtered the capture by IP address (ip.addr) to isolate one host’s traffic, and searched inside TCP payloads to find the packets carrying a specific tool’s traffic.</li>
-          <li><strong>Packet dissection:</strong> opened a TCP [SYN] packet and expanded every layer — Frame, Ethernet II, Internet Protocol Version 4, and Transmission Control Protocol.</li>
-          <li><strong>Values read from the capture:</strong> frame length, IP header length and total length, Time to Live, source and destination IP and MAC addresses, and the TCP source and destination ports.</li>
-          <li><strong>Protocol identification:</strong> identified ICMP as the protocol behind the Echo (ping) request traffic in the capture.</li>
+          <li><strong>Display filters:</strong> filtered by IP address (ip.addr) to isolate one host's traffic, and searched TCP payloads for a specific tool's traffic.</li>
+          <li><strong>Packet dissection:</strong> opened a TCP [SYN] packet and expanded every layer — Frame, Ethernet II, IPv4, and TCP.</li>
+          <li><strong>Values read from the capture:</strong> frame length, IP header and total length, Time to Live, source and destination IP and MAC addresses, TCP source and destination ports.</li>
+          <li><strong>Protocol identification:</strong> ICMP as the protocol behind the Echo (ping) request traffic.</li>
         </ul>
       </div>
     </div>
@@ -869,16 +740,16 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>tcpdump — Capture Your First Packet</h3>
-          <p>Completed — captured packets from the command line with tcpdump, scoring 100% on the activity</p>
+          <p>Completed — captured packets from the command line with tcpdump, scoring 100%</p>
           <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">tcpdump</span><span class="pill">Packet Capture</span><span class="pill">Linux Terminal</span><span class="pill">Google Cybersecurity Certificate</span><span class="pill">Score: 100%</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Completed activity from the Google Cybersecurity Professional Certificate — “Capture your first packet” (Google Skills), finished with a perfect score of 100%. Hands-on packet capture in the Linux terminal with tcpdump, following the guided lab steps.</p>
+        <p>Google Cybersecurity Professional Certificate activity — “Capture your first packet” (Google Skills), finished with a perfect score of 100%.</p>
         <ul class="detail-list">
-          <li><strong>Interface identification:</strong> identified the network interfaces in the terminal with <strong>sudo ifconfig</strong> (Task 1).</li>
-          <li><strong>Command-line capture:</strong> captured packets from the command line with tcpdump, following the guided lab steps.</li>
-          <li><strong>How it pairs with Wireshark:</strong> tcpdump and Wireshark both work with .pcap captures via libpcap — tcpdump from the command line, Wireshark in a graphical interface.</li>
+          <li><strong>Interface identification:</strong> identified the network interfaces with <strong>sudo ifconfig</strong>.</li>
+          <li><strong>Command-line capture:</strong> captured packets with tcpdump, following the guided lab steps.</li>
+          <li><strong>How it pairs with Wireshark:</strong> both work with .pcap captures via libpcap — tcpdump from the command line, Wireshark in a graphical interface.</li>
         </ul>
       </div>
     </div>
@@ -900,12 +771,12 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>Intro to Logs and Log Analysis</h3>
-          <p>Covers identifying log types, locating logs, and using regular expressions (RegEx), the command line, and CyberChef for log analysis</p>
+          <p>Planned — log types, locating logs, RegEx, command line, and CyberChef</p>
           <div class="project-meta"><span class="pill planned">Planned</span><span class="pill accent">TryHackMe</span><span class="pill">Log Analysis</span><span class="pill">RegEx</span><span class="pill">CyberChef</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>A planned lab on log analysis: identifying log types, locating logs, and applying RegEx, command-line, and CyberChef techniques — building toward the log analysis named under Security Practices on the résumé.</p>
+        <p>A planned lab on log analysis: identifying log types, locating logs, and applying RegEx, command-line, and CyberChef techniques.</p>
       </div>
     </div>
 
@@ -913,12 +784,12 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>Windows Forensics 1 &amp; 2</h3>
-          <p>Covers registry forensics and file recovery on Windows systems</p>
+          <p>Planned — registry forensics and file recovery on Windows systems</p>
           <div class="project-meta"><span class="pill planned">Planned</span><span class="pill accent">TryHackMe</span><span class="pill">Windows</span><span class="pill">Forensics</span><span class="pill">Registry</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>A planned lab track on Windows forensics — registry forensics and file recovery exercises — building on the completed Windows Fundamentals labs. Not yet completed.</p>
+        <p>A planned lab track on Windows forensics — registry forensics and file recovery. Not yet completed.</p>
       </div>
     </div>
 
@@ -926,21 +797,21 @@
       <button class="project-head" aria-expanded="false">
         <div>
           <h3>Splunk Basics, Incident Handling with Splunk, and Splunk (2 &amp; 3)</h3>
-          <p>Covers navigating Splunk, incident handling with Splunk, and the Boss of the SOC investigation scenario for security analysis</p>
+          <p>Planned — navigating Splunk, incident handling, and the Boss of the SOC scenario</p>
           <div class="project-meta"><span class="pill planned">Planned</span><span class="pill accent">TryHackMe</span><span class="pill">Splunk</span><span class="pill">SIEM</span><span class="pill">Boss of the SOC</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>A planned lab track on SIEM work in Splunk — navigating the platform, conducting incident handling, and working through the Boss of the SOC investigation scenario — building toward the SIEM work named under Tools/Languages on the résumé (Splunk).</p>
+        <p>A planned lab track on SIEM work in Splunk — navigating the platform, incident handling, and the Boss of the SOC investigation scenario.</p>
       </div>
     </div>
   </section>
 
-  <!-- JOURNALS & PROJECT DOCUMENTS — FOUR REQUIRED SUBSECTIONS -->
+  <!-- JOURNALS & PROJECT DOCUMENTS -->
   <section id="journals-documents">
-    <div class="sec-label"><span class="sec-num">06</span><h2>Journals &amp; Project Documents</h2></div>
+    <div class="sec-label"><span class="sec-num">05</span><h2>Journals &amp; Project Documents</h2></div>
     <div class="sec-rule"></div>
-    <p class="sec-intro">Four subsections with project documents and journals linked for review.</p>
+    <p class="sec-intro">Project documents and journals, linked for review.</p>
 
     <div class="subsection-grid">
       <article class="card subsection-card reveal" id="tryhackme-journal">
@@ -980,7 +851,7 @@
 
   <!-- PROFESSIONAL EXPERIENCE -->
   <section id="experience">
-    <div class="sec-label"><span class="sec-num">07</span><h2>Professional Experience</h2></div>
+    <div class="sec-label"><span class="sec-num">06</span><h2>Experience</h2></div>
     <div class="sec-rule"></div>
 
     <div class="timeline">
@@ -990,9 +861,8 @@
           <div class="role-date">08/2025 - Present</div>
         </div>
         <ul>
-          <li>Process 300+ returned units per shift at a high-volume customer fulfillment center, inspecting items and sorting them for restock, repackaging, or disposal per quality guidelines</li>
-          <li>Scan and track returns through the facility’s inventory system to keep records accurate and support daily processing targets</li>
-          <li>Coordinate with teammates across shifts to keep return volume moving during peak periods while following all safety procedures</li>
+          <li>Process 300+ returned units per shift — inspect and sort for restock, repackaging, or disposal per quality guidelines</li>
+          <li>Scan and track returns in the inventory system; coordinate across shifts during peak volume</li>
         </ul>
       </article>
 
@@ -1002,9 +872,8 @@
           <div class="role-date">03/2025 - 07/2025</div>
         </div>
         <ul>
-          <li>Prepared 50–80 sandwiches per shift in a fast-paced kitchen, following recipes and food safety standards to keep orders accurate and on time</li>
-          <li>Worked the line with a 12-person kitchen team during peak rush, coordinating with front of house to hit the 3-minute ticket time goal</li>
-          <li>Maintained cleanliness and organization of workstations per health and sanitation guidelines, passing two Department of Health inspections</li>
+          <li>Prepared 50–80 sandwiches per shift with a 12-person kitchen team during peak rush, following recipes and food safety standards</li>
+          <li>Maintained workstations per health and sanitation guidelines</li>
         </ul>
       </article>
 
@@ -1014,8 +883,7 @@
           <div class="role-date">01/2018 - 12/2020</div>
         </div>
         <ul>
-          <li>Taught Mathematics, Agricultural Science, and Basic Science to students ages 7-14, breaking complex topics into clear, engaging lessons</li>
-          <li>Mentored students in and out of the classroom; many have gone on to universities across Nigeria, with several now graduated</li>
+          <li>Taught Mathematics, Agricultural Science, and Basic Science to students ages 7-14; mentored students in and out of the classroom</li>
         </ul>
       </article>
 
@@ -1025,8 +893,7 @@
           <div class="role-date">01/2021 - 12/2021</div>
         </div>
         <ul>
-          <li>Delivered lessons in Mathematics, Agricultural Science, and Basic Science for students ages 7-14, adapting teaching to different learning levels</li>
-          <li>Earned a reputation for dedication to student growth, guiding students academically and personally</li>
+          <li>Delivered lessons in Mathematics, Agricultural Science, and Basic Science for ages 7-14, adapting to different learning levels</li>
         </ul>
       </article>
     </div>
@@ -1034,7 +901,7 @@
 
   <!-- EDUCATION, CERTIFICATES, & CERTIFICATIONS -->
   <section id="education">
-    <div class="sec-label"><span class="sec-num">08</span><h2>Education, Certificates, &amp; Certifications</h2></div>
+    <div class="sec-label"><span class="sec-num">07</span><h2>Education &amp; Certifications</h2></div>
     <div class="sec-rule"></div>
 
     <div class="edu-grid">
@@ -1044,8 +911,8 @@
           <div class="edu-date">Expected 01/2027</div>
         </div>
         <ul>
-          <li>Developed a comprehensive understanding of cybersecurity’s role in organizational security by using Linux, SQL, Python, SIEM tools, IDS, and network analyzers to identify and mitigate risks in hands-on projects, including security audits, incident responses, and vulnerability analyses</li>
-          <li>Partnered with a Career Coach through biweekly 1:1s and weekly cohort workshops, sustaining 20-25 hrs/week of coursework while independently managing scheduling to meet program deadlines</li>
+          <li>Linux, SQL, Python, SIEM tools, IDS, and network analyzers in hands-on projects — security audits, incident response, vulnerability analysis</li>
+          <li>Biweekly 1:1s with a Career Coach and weekly cohort workshops; 20–25 hrs/week of coursework</li>
         </ul>
         <span class="badge">In Progress · Expected 01/2027</span>
       </article>
@@ -1056,7 +923,7 @@
           <div class="edu-date">12/2018</div>
         </div>
         <ul>
-          <li>Trained in crop production, animal husbandry, soil science, and farm management, with professional preparation in lesson planning and classroom management</li>
+          <li>Crop production, animal husbandry, soil science, and farm management; lesson planning and classroom management</li>
         </ul>
         <span class="badge done">Completed · 12/2018</span>
       </article>
@@ -1066,7 +933,7 @@
           <h3>CompTIA Security+ — In Progress</h3>
         </div>
         <ul>
-          <li>Self-study: network protocols and common ports, packet analysis with tcpdump and Wireshark, TCP/IP fundamentals, DNS abuse, network hardening</li>
+          <li>Network protocols and common ports, packet analysis with tcpdump and Wireshark, TCP/IP fundamentals, DNS abuse, network hardening</li>
         </ul>
         <span class="badge">In Progress</span>
       </article>
@@ -1078,25 +945,20 @@
     <div>
       <p class="cta-kicker">Seeking entry-level cybersecurity role</p>
       <h2>Protecting systems<br>and data — starting<br>with strong fundamentals.</h2>
-      <p>Winder, GA based, with working knowledge of Python, Linux, and SQL and hands-on exposure to Splunk, Wireshark, tcpdump, and Suricata. This portfolio mirrors my résumé so you can verify every project and role in one place.</p>
+      <p>Winder, GA based. Python, Linux, SQL, Splunk, Wireshark, tcpdump, Suricata — and a résumé you can verify here.</p>
       <div class="cta-actions">
         <a class="btn btn-light" href="mailto:Oluwatonai@gmail.com">Oluwatonai@gmail.com</a>
-        <a class="btn" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn" href="https://www.linkedin.com/in/Israeloluwatona" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
-      <p class="cta-note">LinkedIn button points to linkedin.com — swap in your personal profile URL when you add this link to your résumé headline.</p>
     </div>
     <div class="cta-box">
       <div class="box-label">Résumé at a glance</div>
       <ul>
-        <li>Google Cybersecurity Professional Certificate — Expected 01/2027 (Merit America)</li>
-        <li>Incident report case study — ICMP flood DDoS mapped to all five NIST CSF functions</li>
-        <li>SQL project — Apply Filters to SQL Queries: six filtered investigations using AND, OR, NOT, and LIKE</li>
-        <li>Coursework projects — Vulnerability Assessment Report (public database server, NIST SP 800-30 Rev. 1), Home Asset Inventory, Risk Register (asset: Funds), and Access Control Worksheet</li>
-        <li>Wireshark — Analyze Your First Packet activity completed with a perfect score of 100% (display filters and layer-by-layer packet dissection)</li>
-        <li>tcpdump — Capture Your First Packet activity completed with a perfect score of 100% (command-line packet capture, interface identification with sudo ifconfig)</li>
-        <li>TryHackMe — Linux &amp; Windows Fundamentals 1–3, Networking Fundamentals, and How Computers Work completed</li>
-        <li>Amazon Warehouse Associate — 300+ returned units per shift (08/2025 - Present)</li>
-        <li>Teaching foundation: Mathematics, Agricultural Science, Basic Science (2018-2021)</li>
+        <li>Google Cybersecurity Certificate — expected Jan 2027 (Merit America)</li>
+        <li>Incident report case study — ICMP flood DDoS, all five NIST CSF functions</li>
+        <li>SQL project — six filtered investigations (AND, OR, NOT, LIKE)</li>
+        <li>Wireshark &amp; tcpdump — both activities scored 100%</li>
+        <li>Amazon Warehouse Associate — 300+ returned units per shift</li>
       </ul>
     </div>
   </div>
@@ -1120,33 +982,6 @@
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
   });
-
-  // Terminal typing — résumé tool names only
-  var phrases = [
-    "splunk search index=* | stats count by sourcetype",
-    "wireshark filter: tcp.port == 443",
-    "tcpdump -i eth0 -nn host 10.0.0.15",
-    "python3 log_parser.py --file auth.log"
-  ];
-  var el = document.getElementById('typed');
-  var pi = 0, ci = 0, del = false;
-  function tick(){
-    if(!el) return;
-    var w = phrases[pi];
-    if(!del){
-      ci++; el.textContent = w.slice(0, ci);
-      if(ci === w.length){ del = true; setTimeout(tick, 1500); return; }
-      setTimeout(tick, 52);
-    } else {
-      ci--; el.textContent = w.slice(0, ci);
-      if(ci === 0){ del = false; pi = (pi + 1) % phrases.length; setTimeout(tick, 320); return; }
-      setTimeout(tick, 26);
-    }
-  }
-  if(el){
-    if(reduceMotion){ el.textContent = phrases[0]; }
-    else { tick(); }
-  }
 
   // Reveal on scroll — arm only elements below the fold, and only when motion is allowed;
   // anything already in view (or everything, if the observer never fires) stays visible.
@@ -1176,7 +1011,7 @@
     });
   }, {rootMargin: '-38% 0px -55% 0px'}) : null;
   if(spy){
-    ['skills','case-study','sql-project','summary','projects','experience','education'].forEach(function(id){
+    ['skills','projects','experience','contact'].forEach(function(id){
       var s = document.getElementById(id);
       if(s) spy.observe(s);
     });
