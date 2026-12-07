@@ -159,18 +159,8 @@
   .strength span{font-size:12px;color:var(--muted);display:block;margin-top:4px;line-height:1.45}
 
   /* Projects */
-  .journal-card{display:flex;justify-content:space-between;align-items:center;gap:14px 22px;flex-wrap:wrap;margin-bottom:16px}
-  .journal-card h3{margin:0;font-size:16px;line-height:1.35;letter-spacing:-.01em}
-  .journal-card p{margin:5px 0 0;font-size:13.5px;color:var(--muted);line-height:1.55;max-width:62ch}
   .journal-link{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:var(--teal-soft);border:1px solid var(--teal-line);color:var(--teal-strong);font-size:13.5px;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .18s,background .18s,transform .18s}
   .journal-link:hover{border-color:var(--teal);transform:translateY(-1px)}
-  .subsection-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  @media(max-width:720px){.subsection-grid{grid-template-columns:1fr}}
-  .subsection-card{display:flex;flex-direction:column;gap:0}
-  .subsection-card h3{margin:0;font-size:16px;line-height:1.35;letter-spacing:-.01em}
-  .subsection-card p{margin:8px 0 0;font-size:14px;color:var(--ink-2);line-height:1.65}
-  .subsection-card .subsection-actions{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-  .coming-soon-pill{display:inline-flex;align-items:center;padding:7px 12px;border-radius:999px;background:var(--surface-2);border:1px dashed var(--line-strong);color:var(--muted);font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
   .project{border:1px solid var(--line);background:var(--surface);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-sm);transition:border-color .22s,box-shadow .22s}
   .project:hover{border-color:var(--line-strong)}
   .project.open{border-color:var(--teal-line);box-shadow:var(--shadow-md)}
@@ -220,10 +210,6 @@
 
   /* Coursework project details */
   .pill.done{background:var(--teal-soft);border-color:var(--teal-line);color:var(--teal-strong);font-weight:600}
-  .asset-list{display:grid;gap:12px;margin-top:16px}
-  .asset-item{border:1px solid var(--line);border-radius:12px;padding:15px 16px;background:var(--surface)}
-  .asset-item h5{margin:0;font-size:14.5px;line-height:1.4;letter-spacing:-.01em}
-  .asset-item p{margin:8px 0 0!important;font-size:13.5px;line-height:1.65}
   .proj-table{width:100%;border-collapse:collapse;margin:16px 0 0;font-size:13.5px;line-height:1.55}
   .proj-table th,.proj-table td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
   .proj-table th{background:var(--surface-2);font-size:12px;font-weight:700;color:var(--ink)}
@@ -522,11 +508,11 @@
     </div>
   </section>
 
-  <!-- CYBERSECURITY PROJECTS -->
+  <!-- CYBERSECURITY PROJECTS — BEST WORK ONLY -->
   <section id="projects">
     <div class="sec-label"><span class="sec-num">04</span><h2>Projects</h2></div>
     <div class="sec-rule"></div>
-    <p class="sec-intro">Coursework from the Google Cybersecurity Professional Certificate, then TryHackMe labs. Tap an item to expand it.</p>
+    <p class="sec-intro">Selected work from the Google Cybersecurity Professional Certificate and TryHackMe labs. Tap an item to expand it.</p>
 
     <div class="project reveal">
       <button class="project-head" aria-expanded="false">
@@ -566,60 +552,7 @@
           <li><strong>Encryption in transit:</strong> TLS instead of SSL for data in motion.</li>
           <li><strong>Network access:</strong> IP allow-listing for corporate offices, plus private remote access for remote staff worldwide.</li>
         </ul>
-      </div>
-    </div>
-
-    <div class="project reveal">
-      <button class="project-head" aria-expanded="false">
-        <div>
-          <h3>Home Asset Inventory</h3>
-          <p>Home assets classified by access, ownership, location, and sensitivity</p>
-          <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">Asset Management</span><span class="pill">Sensitivity Classification</span><span class="pill">Google Cybersecurity Certificate</span></div>
-        </div><span class="chev">+</span>
-      </button>
-      <div class="project-body">
-        <p>For each home asset, I recorded how often it is accessed, who owns it, where it is used, what information it holds, and the sensitivity classification that follows.</p>
-        <div class="asset-list">
-          <article class="asset-item">
-            <h5>External hard drive</h5>
-            <div class="project-meta"><span class="pill">Occasional access</span><span class="pill">Owner: Homeowner</span><span class="pill">On-premises</span><span class="pill accent">Confidential</span></div>
-            <p>Music and movies.</p>
-          </article>
-          <article class="asset-item">
-            <h5>Streaming media player</h5>
-            <div class="project-meta"><span class="pill">Continuous access</span><span class="pill">Owner: Homeowner</span><span class="pill">On-premises</span><span class="pill accent">Internal-only</span></div>
-            <p>Stores payment card information for movie rentals.</p>
-          </article>
-          <article class="asset-item">
-            <h5>Portable game console</h5>
-            <div class="project-meta"><span class="pill">Occasional access</span><span class="pill">Owner: Friend</span><span class="pill">On- and off-premises</span><span class="pill accent">Internal-only</span></div>
-            <p>Has a camera and microphone.</p>
-          </article>
-        </div>
-      </div>
-    </div>
-
-    <div class="project reveal">
-      <button class="project-head" aria-expanded="false">
-        <div>
-          <h3>Risk Register — Coastal Bank Scenario</h3>
-          <p>Five risks to the asset Funds, scored Likelihood × Severity</p>
-          <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">Risk Assessment</span><span class="pill">Likelihood × Severity</span><span class="pill">Google Cybersecurity Certificate</span></div>
-        </div><span class="chev">+</span>
-      </button>
-      <div class="project-body">
-        <p>Risk assessment for the asset <strong>Funds</strong> in a coastal bank scenario, using <strong>Risk score = Likelihood × Severity</strong>.</p>
-        <table class="proj-table">
-          <thead><tr><th scope="col">Risk</th><th scope="col">Likelihood × Severity</th><th scope="col" class="score-h">Risk score</th></tr></thead>
-          <tbody>
-            <tr><td>Business email compromise</td><td>3 × 3</td><td class="score">9</td></tr>
-            <tr><td>Compromised user database</td><td>2 × 3</td><td class="score">6</td></tr>
-            <tr><td>Financial records leak</td><td>3 × 3</td><td class="score">9</td></tr>
-            <tr><td>Theft</td><td>2 × 2</td><td class="score">4</td></tr>
-            <tr><td>Supply chain disruption</td><td>1 × 3</td><td class="score">3</td></tr>
-          </tbody>
-        </table>
-        <p>Business email compromise and a financial records leak scored highest at 9. Supply chain disruption scored 1 for likelihood — hurricanes in the scenario occur every few years.</p>
+        <p><a class="journal-link" href="https://docs.google.com/document/d/1cHRY6D36jS3yItAc1ERr1yXp_pL3-Xizuo1xvq6nLNo/edit" target="_blank" rel="noopener">Open Vulnerability assessment report ↗</a></p>
       </div>
     </div>
 
@@ -650,24 +583,6 @@
     <div class="project reveal">
       <button class="project-head" aria-expanded="false">
         <div>
-          <h3>TryHackMe Labs — Completed</h3>
-          <p>Linux, Windows, networking, and computing fundamentals</p>
-          <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">TryHackMe</span><span class="pill">Linux</span><span class="pill">Windows</span><span class="pill">Networking</span></div>
-        </div><span class="chev">+</span>
-      </button>
-      <div class="project-body">
-        <ul class="detail-list">
-          <li><strong>Linux Fundamentals 1, 2 &amp; 3</strong> — directories and files, permissions, logs, common utilities.</li>
-          <li><strong>Windows Fundamentals 1, 2 &amp; 3</strong> — file systems (FAT/NTFS), UAC, registry, firewall, system configuration.</li>
-          <li><strong>Networking Fundamentals</strong> — networking concepts, protocols, and how networks are structured.</li>
-          <li><strong>How Computers Work</strong> — how computer hardware and operating systems work together.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="project reveal">
-      <button class="project-head" aria-expanded="false">
-        <div>
           <h3>Packet Analysis — Wireshark &amp; tcpdump</h3>
           <p>Two packet-analysis activities, both completed with a perfect score of 100%</p>
           <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">Wireshark</span><span class="pill accent">tcpdump</span><span class="pill">Google Cybersecurity Certificate</span><span class="pill">Score: 100%</span></div>
@@ -691,67 +606,26 @@
     <div class="project reveal">
       <button class="project-head" aria-expanded="false">
         <div>
-          <h3>TryHackMe Labs — Planned</h3>
-          <p>Linux strength training, log analysis, Windows forensics, and Splunk</p>
-          <div class="project-meta"><span class="pill planned">Planned</span><span class="pill accent">TryHackMe</span><span class="pill">Linux</span><span class="pill">Log Analysis</span><span class="pill">Forensics</span><span class="pill">Splunk</span></div>
+          <h3>TryHackMe Labs — Completed</h3>
+          <p>Linux, Windows, networking, and computing fundamentals</p>
+          <div class="project-meta"><span class="pill done">Completed</span><span class="pill accent">TryHackMe</span><span class="pill">Linux</span><span class="pill">Windows</span><span class="pill">Networking</span></div>
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
         <ul class="detail-list">
-          <li><strong>Linux Strength Training</strong> — further Linux fluency beyond the Fundamentals labs.</li>
-          <li><strong>Intro to Logs and Log Analysis</strong> — log types, locating logs, RegEx, command line, CyberChef.</li>
-          <li><strong>Windows Forensics 1 &amp; 2</strong> — registry forensics and file recovery on Windows.</li>
-          <li><strong>Splunk Basics, Incident Handling with Splunk, and Splunk (2 &amp; 3)</strong> — navigating Splunk, incident handling, Boss of the SOC scenario.</li>
+          <li><strong>Linux Fundamentals 1, 2 &amp; 3</strong> — directories and files, permissions, logs, common utilities.</li>
+          <li><strong>Windows Fundamentals 1, 2 &amp; 3</strong> — file systems (FAT/NTFS), UAC, registry, firewall, system configuration.</li>
+          <li><strong>Networking Fundamentals</strong> — networking concepts, protocols, and how networks are structured.</li>
+          <li><strong>How Computers Work</strong> — how computer hardware and operating systems work together.</li>
         </ul>
+        <p><a class="journal-link" href="https://docs.google.com/document/d/18PXiqhEAqqs6-09bZQGzXHQvK-DrExasB9EL1WrTQng/edit" target="_blank" rel="noopener">Open TryHackMe Journal document ↗</a></p>
       </div>
     </div>
   </section>
 
-  <!-- JOURNALS & PROJECT DOCUMENTS -->
-  <section id="journals-documents">
-    <div class="sec-label"><span class="sec-num">05</span><h2>Journals &amp; Project Documents</h2></div>
-    <div class="sec-rule"></div>
-    <p class="sec-intro">Project documents and journals, linked for review.</p>
-
-    <div class="subsection-grid">
-      <article class="card subsection-card reveal" id="tryhackme-journal">
-        <h3>TryHackMe Journal</h3>
-        <p>Journal document for TryHackMe labs and coursework.</p>
-        <div class="subsection-actions">
-          <a class="journal-link" href="https://docs.google.com/document/d/18PXiqhEAqqs6-09bZQGzXHQvK-DrExasB9EL1WrTQng/edit" target="_blank" rel="noopener">Open TryHackMe Journal document ↗</a>
-        </div>
-      </article>
-
-      <article class="card subsection-card reveal" id="incident-handlers-journal">
-        <h3>Incident Handler's Journal (Coming Soon)</h3>
-        <p>Coming soon.</p>
-        <div class="subsection-actions">
-          <span class="coming-soon-pill">Coming Soon</span>
-        </div>
-      </article>
-
-      <article class="card subsection-card reveal" id="vulnerable-system-analysis">
-        <h3>Vulnerable System Analysis (Coming Soon)</h3>
-        <p>Project document: “Vulnerability assessment report”.</p>
-        <div class="subsection-actions">
-          <a class="journal-link" href="https://docs.google.com/document/d/1cHRY6D36jS3yItAc1ERr1yXp_pL3-Xizuo1xvq6nLNo/edit" target="_blank" rel="noopener">Open Vulnerability assessment report ↗</a>
-        </div>
-      </article>
-
-      <article class="card subsection-card reveal" id="sql-query">
-        <h3>SQL Query (Coming Soon)</h3>
-        <p>SQL Query project document — Apply Filters to SQL Queries.</p>
-        <div class="subsection-actions">
-          <a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">Open SQL Query project document ↗</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-
   <!-- PROFESSIONAL EXPERIENCE -->
   <section id="experience">
-    <div class="sec-label"><span class="sec-num">06</span><h2>Experience</h2></div>
+    <div class="sec-label"><span class="sec-num">05</span><h2>Experience</h2></div>
     <div class="sec-rule"></div>
 
     <div class="timeline">
@@ -801,7 +675,7 @@
 
   <!-- EDUCATION, CERTIFICATES, & CERTIFICATIONS -->
   <section id="education">
-    <div class="sec-label"><span class="sec-num">07</span><h2>Education &amp; Certifications</h2></div>
+    <div class="sec-label"><span class="sec-num">06</span><h2>Education &amp; Certifications</h2></div>
     <div class="sec-rule"></div>
 
     <div class="edu-grid">
