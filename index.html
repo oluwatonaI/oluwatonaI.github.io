@@ -364,6 +364,34 @@
   .cta-kicker{color:var(--mint)}
   ::selection{background:var(--mint);color:#04140e}
   @media (prefers-reduced-motion: reduce){.project:hover{transform:none}}
+  /* Clickable links in place of repeated text */
+  .text-link,.pill-link{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:var(--teal-soft);border:1px solid var(--teal-line);color:var(--teal-strong);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .18s,transform .18s}
+  .text-link:hover,.pill-link:hover{border-color:var(--teal);transform:translateY(-1px)}
+  .pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .journal-link{padding:12px 20px;font-size:15px}
+  a.stat-chips-item,a.stat,a.icon-card{display:block;text-decoration:none;color:inherit}
+  .stat-chips li{padding:0}
+  .stat-chips a{display:inline-block;padding:9px 16px;border-radius:999px;text-decoration:none;color:var(--mint);font-weight:600;transition:border-color .18s,background .18s}
+  .stat-chips a:hover{background:rgba(46,230,168,.16);color:#fff}
+  a.stat{transition:border-color .18s,background .18s,transform .18s}
+  a.stat:hover{border-color:rgba(63,224,197,.55);background:rgba(255,255,255,.08);transform:translateY(-1px)}
+  a.icon-card:hover h3{color:var(--mint)}
+  .tag-list li a{color:inherit;text-decoration:none}
+  .tag-list li:has(a){background:var(--teal-soft);border-color:var(--teal-line);color:var(--teal-strong);font-weight:600}
+  .tag-list li:has(a):hover{border-color:var(--teal)}
+  .tag-list li a::after{content:" ↗";font-size:11px;opacity:.75}
+  .doc-links{list-style:none;margin:0;padding:6px 10px;display:grid}
+  .doc-links li{display:flex;justify-content:space-between;align-items:center;gap:12px 18px;flex-wrap:wrap;padding:13px 12px}
+  .doc-links li + li{border-top:1px solid var(--line)}
+  .doc-links b{font-size:15px}
+  .doc-links span{font-size:13px;color:var(--muted)}
+  .cta-box ul a{color:inherit;text-decoration:none}
+  .cta-box ul a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:rgba(46,230,168,.10);border:1px solid var(--teal-line);color:var(--mint);font-weight:600;transition:border-color .18s,background .18s,transform .18s}
+  .cta-box ul a:hover{border-color:var(--teal);background:rgba(46,230,168,.18);transform:translateY(-1px)}
+  footer a{display:inline-flex;padding:7px 13px;border-radius:999px;background:var(--teal-soft);border:1px solid var(--teal-line);color:var(--teal-strong);font-weight:600}
+  footer a:hover{border-color:var(--teal)}
+  a:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:6px}
+  @media (prefers-reduced-motion: reduce){a.stat:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -432,10 +460,10 @@
           <p class="pill-status"><span class="dot-live"></span> Open to entry-level cybersecurity roles · Winder, GA</p>
           <p class="role-line">Entry-level <strong>Cybersecurity Analyst</strong> — Merit America trainee, Google Cybersecurity Professional Certificate (expected 01/2027)</p>
           <ul class="stat-chips" aria-label="Highlights">
-            <li><b>300+</b> units / shift at Amazon</li>
-            <li><b>Linux 1–3</b> completed</li>
-            <li><b>NIST CSF</b> case study</li>
-            <li><b>Google Cert</b> · Jan 2027</li>
+            <li><a href="#experience"><b>300+</b> units / shift at Amazon</a></li>
+            <li><a href="#projects"><b>Linux 1–3</b> completed</a></li>
+            <li><a href="#case-study"><b>NIST CSF</b> case study</a></li>
+            <li><a href="#education"><b>Google Cert</b> · Jan 2027</a></li>
           </ul>
           <p class="hero-sum">Entry-level Cybersecurity Analyst with <strong>1.5+ years of experience in high-volume, fast-paced operational environments</strong>. Currently completing the Google Cybersecurity Professional Certificate, with working knowledge of Python, Linux, and SQL, and hands-on exposure to Splunk, Wireshark, tcpdump, and Suricata. Seeking an entry-level cybersecurity role where strong problem-solving and communication skills can be applied to help protect organizational systems and data.</p>
           <div class="contact-row">
@@ -447,7 +475,7 @@
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
               LinkedIn
             </a>
-            <a class="chip" href="#contact">
+            <a class="chip" href="#summary">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>
               Résumé summary
             </a>
@@ -469,10 +497,10 @@
             </div>
           </div>
           <div class="stats">
-            <div class="stat"><b>300+</b><span>returned units processed per shift at Amazon</span></div>
-            <div class="stat"><b>Jan 2027</b><span>Google Cybersecurity Certificate completion (Merit America)</span></div>
-            <div class="stat"><b>5</b><span>NIST CSF functions applied in the incident report case study</span></div>
-            <div class="stat"><b>20–25 hrs</b><span>of cybersecurity coursework sustained weekly</span></div>
+            <a class="stat" href="#experience"><b>300+</b><span>returned units processed per shift at Amazon</span></a>
+            <a class="stat" href="#education"><b>Jan 2027</b><span>Google Cybersecurity Certificate completion (Merit America)</span></a>
+            <a class="stat" href="#case-study"><b>5</b><span>NIST CSF functions applied in the incident report case study</span></a>
+            <a class="stat" href="#education"><b>20–25 hrs</b><span>of cybersecurity coursework sustained weekly</span></a>
           </div>
         </div>
       </div>
@@ -483,7 +511,7 @@
   <div class="iconband">
     <div class="iconband-inner">
       <div class="icon-grid">
-        <article class="icon-card reveal">
+        <a class="icon-card reveal" href="#projects">
           <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M13 32h21a7 7 0 0 0 1.2-13.9A10.5 10.5 0 0 0 15.3 20 6.8 6.8 0 0 0 13 32Z"/>
             <path d="M24 27l5.5 1.8v3.4c0 3.4-2.3 5.5-5.5 6.8-3.2-1.3-5.5-3.4-5.5-6.8v-3.4L24 27Z" stroke="#ff6a4d" fill="#ffe9e2"/>
@@ -491,8 +519,8 @@
           </svg>
           <h3>Network Security</h3>
           <p>NDR, firewalls, and IDS/IPS — Suricata, Wireshark, tcpdump</p>
-        </article>
-        <article class="icon-card reveal">
+        </a>
+        <a class="icon-card reveal" href="#case-study">
           <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="24" cy="24" r="13"/>
             <path d="M24 5v7M24 36v7M5 24h7M36 24h7"/>
@@ -501,8 +529,8 @@
           </svg>
           <h3>Threat &amp; Log Analysis</h3>
           <p>Alert triage and log review with Splunk and IDS/IPS tooling</p>
-        </article>
-        <article class="icon-card reveal">
+        </a>
+        <a class="icon-card reveal" href="#case-study">
           <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="13" y="7" width="22" height="34" rx="3"/>
             <path d="M19 7.5V5.8A2.3 2.3 0 0 1 21.3 3.5h5.4A2.3 2.3 0 0 1 29 5.8v1.7"/>
@@ -514,8 +542,8 @@
           </svg>
           <h3>Frameworks &amp; Controls</h3>
           <p>NIST CSF and ISO 27001 — Identify, Protect, Detect, Respond, Recover</p>
-        </article>
-        <article class="icon-card reveal">
+        </a>
+        <a class="icon-card reveal" href="#projects">
           <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="17" cy="17" r="5.5"/>
             <path d="M5.5 35c1-6 5.4-9.4 11.5-9.4 3.4 0 6.3 1.1 8.3 3.2"/>
@@ -528,7 +556,7 @@
           </svg>
           <h3>Security Operations</h3>
           <p>Incident handling and SOC fundamentals from hands-on coursework</p>
-        </article>
+        </a>
       </div>
     </div>
   </div>
@@ -544,8 +572,8 @@
       <article class="card skill-group reveal">
         <h3><svg class="skill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6M12 19h8"/></svg> Tools / Languages</h3>
         <ul class="tag-list">
-          <li class="hl">Linux</li><li class="hl">Windows</li><li class="hl">SQL (BigQuery, MySQL)</li><li class="hl">Python</li>
-          <li>SIEM tools (Splunk)</li><li>Network Protocol Analyzers (Wireshark, tcpdump)</li><li>IDS/IPS (Suricata)</li>
+          <li class="hl"><a href="#projects">Linux</a></li><li class="hl"><a href="#projects">Windows</a></li><li class="hl"><a href="#sql-project">SQL (BigQuery, MySQL)</a></li><li class="hl">Python</li>
+          <li><a href="#projects">SIEM tools (Splunk)</a></li><li><a href="#projects">Network Protocol Analyzers (Wireshark, tcpdump)</a></li><li><a href="#case-study">IDS/IPS (Suricata)</a></li>
         </ul>
         <div class="meters" aria-label="Strongest hands-on areas">
           <div class="meter"><span>Linux &amp; Windows</span><span class="meter-track"><i style="--w:88%"></i></span><em>Core</em></div>
@@ -557,8 +585,8 @@
       <article class="card skill-group reveal">
         <h3><svg class="skill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10Z"/><path d="m9 11.5 2 2 4-4.5"/></svg> Security Practices</h3>
         <ul class="tag-list">
-          <li class="hl">Information Security</li><li class="hl">Network Security (NDR)</li><li>Vulnerability Assessment</li>
-          <li>Threat Analysis (IDS/IPS)</li><li>Log Analysis</li><li>Security Frameworks and Controls (NIST, ISO 27001)</li>
+          <li class="hl">Information Security</li><li class="hl"><a href="#case-study">Network Security (NDR)</a></li><li><a href="https://docs.google.com/document/d/1cHRY6D36jS3yItAc1ERr1yXp_pL3-Xizuo1xvq6nLNo/edit" target="_blank" rel="noopener">Vulnerability Assessment</a></li>
+          <li><a href="#case-study">Threat Analysis (IDS/IPS)</a></li><li><a href="#projects">Log Analysis</a></li><li><a href="#case-study">Security Frameworks and Controls (NIST, ISO 27001)</a></li>
         </ul>
       </article>
 
@@ -571,7 +599,8 @@
 
       <article class="card skill-group reveal">
         <h3><svg class="skill-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg> How this maps to the work</h3>
-        <p class="skill-note">Same toolset named on the résumé — Linux and Windows fundamentals, log analysis with Splunk, packet analysis with Wireshark/tcpdump, and IDS concepts with Suricata, covered in Merit America coursework and in the completed and planned TryHackMe labs below.</p>
+        <p class="skill-note">Same toolset named on the résumé — Linux and Windows fundamentals, log analysis with Splunk, packet analysis with Wireshark/tcpdump, and IDS concepts with Suricata.</p>
+        <p class="pill-row"><a class="journal-link" href="#education">Merit America coursework →</a><a class="journal-link" href="#projects">TryHackMe labs ↓</a><a class="journal-link" href="https://tryhackme.com/p/oluwatonai" target="_blank" rel="noopener">TryHackMe profile ↗</a></p>
       </article>
     </div>
   </section>
@@ -601,11 +630,11 @@
         </ol>
         <div class="csf">
           <div class="csf-head">NIST Cybersecurity Framework — function by function</div>
-          <div class="csf-row"><span class="csf-fn">Identify</span><p>A malicious actor or actors targeted the company with an ICMP flood attack. The entire internal network was affected. All critical network resources needed to be secured and restored to a functioning state.</p></div>
-          <div class="csf-row"><span class="csf-fn">Protect</span><p>The cybersecurity team implemented a new firewall rule to limit the rate of incoming ICMP packets and an IDS/IPS system to filter out some ICMP traffic based on suspicious characteristics.</p></div>
-          <div class="csf-row"><span class="csf-fn">Detect</span><p>The cybersecurity team configured source IP address verification on the firewall to check for spoofed IP addresses on incoming ICMP packets and implemented network monitoring software to detect abnormal traffic patterns.</p></div>
-          <div class="csf-row"><span class="csf-fn">Respond</span><p>For future security events, the cybersecurity team will isolate affected systems to prevent further disruption to the network. They will attempt to restore any critical systems and services that were disrupted by the event. Then, the team will analyze network logs to check for suspicious and abnormal activity. The team will also report all incidents to upper management and appropriate legal authorities, if applicable.</p></div>
-          <div class="csf-row"><span class="csf-fn">Recover</span><p>To recover from a DDoS attack by ICMP flooding, access to network services needs to be restored to a normal functioning state. In the future, external ICMP flood attacks can be blocked at the firewall. Then, all non-critical network services should be stopped to reduce internal network traffic. Next, critical network services should be restored first. Finally, once the flood of ICMP packets has timed out, all non-critical network systems and services can be brought back online.</p></div>
+          <div class="csf-row"><span class="csf-fn">Identify</span><p>An ICMP flood DDoS hit the entire internal network; critical resources needed securing and restoring.</p></div>
+          <div class="csf-row"><span class="csf-fn">Protect</span><p>Added a firewall rule rate-limiting incoming ICMP and an IDS/IPS filtering suspicious ICMP traffic.</p></div>
+          <div class="csf-row"><span class="csf-fn">Detect</span><p>Enabled source IP verification for spoofed packets and network monitoring for abnormal traffic patterns.</p></div>
+          <div class="csf-row"><span class="csf-fn">Respond</span><p>Isolate affected systems, restore critical services, analyze logs, and report incidents to management.</p></div>
+          <div class="csf-row"><span class="csf-fn">Recover</span><p>Block ICMP floods at the firewall, stop non-critical services, restore critical ones first, then bring the rest back.</p></div>
         </div>
         <p class="case-note">Incident report write-up from the Google Cybersecurity Professional Certificate coursework — applying the NIST CSF functions (Identify, Protect, Detect, Respond, Recover) to a coursework incident scenario.</p>
       </div>
@@ -617,15 +646,8 @@
   <section id="sql-project">
     <div class="sec-label"><span class="sec-num">03</span><h2>Apply Filters to SQL Queries</h2><span class="feat-tag">Completed Project</span></div>
     <div class="sec-rule"></div>
-    <p class="sec-intro">A completed portfolio document from the Google Cybersecurity Professional Certificate — investigating login attempts and employee machines with SQL filters. Two example queries are shown below; the full set of six is in the linked document.</p>
-
-    <div class="card sql-doc-bar reveal">
-      <div>
-        <h3>Full portfolio document</h3>
-        <p>“Apply Filters to SQL Queries” — project description, all six queries with explanations, and summary, ready to share with employers and recruiters.</p>
-      </div>
-      <a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">View all 6 queries ↗</a>
-    </div>
+    <p class="sec-intro">Investigating login attempts and employee machines with SQL filters. Two examples below.</p>
+    <p class="pill-row" style="margin:0 0 18px"><a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">View all 6 queries ↗</a></p>
 
     <div class="project open reveal">
       <button class="project-head" aria-expanded="true">
@@ -636,7 +658,7 @@
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p><strong>Project description:</strong> As a security professional at a large organization, I investigated potential security issues involving login attempts and employee machines. Using SQL filters — AND, OR, NOT, and LIKE — I queried the log_in_attempts and employees tables to pull exactly the records each investigation needed. Two examples are shown here — one using AND, one using NOT with LIKE — and all six queries are in the linked document above.</p>
+        <p>Queried the <strong>log_in_attempts</strong> and <strong>employees</strong> tables with AND, OR, NOT, and LIKE filters. The full set of six also covers OR, date filtering, and employees needing machine updates.</p>
 
         <div class="query-list">
           <article class="query-item">
@@ -652,12 +674,6 @@
           </article>
         </div>
 
-        <p><a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">View all 6 queries ↗</a></p>
-
-        <div class="sql-summary">
-          <strong>Summary</strong>
-          <p>Across the full set of six queries, I used AND to combine conditions, OR to include multiple values, NOT to exclude data, and LIKE with % to match patterns in text. Filtering by dates and times focused the investigation on the after-hours and event-day windows that mattered, and pattern matching handled real-world values like 'MEX' versus 'MEXICO'. Together, these filters turned two large tables into precise, investigation-ready answers.</p>
-        </div>
       </div>
     </div>
   </section>
@@ -679,7 +695,8 @@
   <section id="projects">
     <div class="sec-label"><span class="sec-num">05</span><h2>Cybersecurity Projects</h2></div>
     <div class="sec-rule"></div>
-    <p class="sec-intro">Completed coursework projects from the Google Cybersecurity Professional Certificate, followed by TryHackMe labs — completed labs and planned labs are labeled separately. Tap an item to expand the details.</p>
+    <p class="sec-intro">Google Cybersecurity coursework plus TryHackMe labs — completed and planned are labeled separately. Tap an item to expand.</p>
+    <p class="pill-row" style="margin:0 0 18px"><a class="journal-link" href="https://tryhackme.com/p/oluwatonai" target="_blank" rel="noopener">TryHackMe profile ↗</a></p>
 
     <div class="project reveal">
       <button class="project-head" aria-expanded="false">
@@ -690,14 +707,8 @@
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Coursework project from the Google Cybersecurity Professional Certificate. I queried the <strong>log_in_attempts</strong> and <strong>employees</strong> tables in MariaDB using AND, OR, NOT, and LIKE filters to investigate login activity and identify employees whose machines needed security updates. Each query is documented in the full SQL project above — what it does, how it works, and what it returned.</p>
-        <ul class="detail-list">
-          <li><strong>Failed logins after business hours:</strong> filtered for failed logins after 18:00 to isolate after-hours activity.</li>
-          <li><strong>Logins on specific dates:</strong> pulled login attempts for the dates under investigation.</li>
-          <li><strong>Logins outside Mexico:</strong> used NOT with LIKE to return logins originating outside Mexico, handling both “MEX” and “MEXICO” values.</li>
-          <li><strong>Employees needing updates:</strong> filtered employees by department and office to identify who needed machine security updates.</li>
-        </ul>
-        <p><a class="journal-link" href="#sql-project">See the SQL project examples ↑</a></p>
+        <p>Same project as the SQL section above — AND, OR, NOT, and LIKE filters on the log_in_attempts and employees tables in MariaDB.</p>
+        <p><a class="journal-link" href="#sql-project">See the examples ↑</a> <a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">Full document — all 6 queries ↗</a></p>
       </div>
     </div>
 
@@ -710,16 +721,8 @@
         </div><span class="chev">+</span>
       </button>
       <div class="project-body">
-        <p>Coursework from the Google Cybersecurity Professional Certificate. A vulnerability assessment of a public database server, focused on its current access controls over a three-month assessment period, with risk analysis guided by <strong>NIST SP 800-30 Rev. 1</strong>.</p>
-
-        <p class="detail-label">System Description</p>
-        <p style="margin-top:8px">The server hardware consists of a powerful CPU processor and 128GB of memory. It runs on the latest version of the Linux operating system and hosts a MySQL database management system. It is configured with a stable network connection using IPv4 addresses and interacts with other servers on the network. Security measures include SSL/TLS encrypted connections.</p>
-
-        <p class="detail-label">Scope</p>
-        <p style="margin-top:8px">The scope of this vulnerability assessment relates to the current access controls of the system. The assessment covers a period of three months, from June to August. NIST SP 800-30 Rev. 1 is used to guide the risk analysis of the information system.</p>
-
-        <p class="detail-label">Purpose</p>
-        <p style="margin-top:8px">The database is valuable because employees use it every day to pull data and find customers. It needs to be secure to keep out threat actors who may try to take over the database through malicious attempts. If it were disabled, employees would be unable to access the data, work would stop, and customers could not be served properly. This assessment identifies the vulnerabilities in the database, how it can be accessed, and how it can be protected.</p>
+        <p>Assessed access controls on a public MySQL database server (Linux, SSL/TLS) over three months, guided by <strong>NIST SP 800-30 Rev. 1</strong>. Full system description, scope, purpose, and remediation are in the report.</p>
+        <p><a class="journal-link" href="https://docs.google.com/document/d/1cHRY6D36jS3yItAc1ERr1yXp_pL3-Xizuo1xvq6nLNo/edit" target="_blank" rel="noopener">Open the full vulnerability assessment report ↗</a></p>
 
         <p class="detail-label">Risk Assessment</p>
         <table class="proj-table">
@@ -731,18 +734,7 @@
           </tbody>
         </table>
         <p style="font-size:13px;color:var(--muted)">L = Likelihood, S = Severity, Risk = Likelihood × Severity. Each threat event is paired with a threat source that could realistically carry it out.</p>
-
-        <p class="detail-label">Approach</p>
-        <p style="margin-top:8px">Risks considered the data storage and management methods of the business. The likelihood of a threat occurrence and the impact of these potential events were weighed against the risks to day-to-day operational needs. I chose these three threats because they are the most severe. They are the most severe because they can shut down the database and also expose customer PII. They matter to the business because integrity must be upheld.</p>
-
-        <p class="detail-label">Remediation Strategy</p>
-        <p style="margin-top:8px">Implementation of authentication, authorization, and auditing mechanisms to ensure that only authorized users access the database server. This includes using strong passwords, role-based access controls, and multi-factor authentication to limit user privileges. Encryption of data in motion using TLS instead of SSL. IP allow-listing for corporate offices to prevent unauthorized access. Remote staff worldwide need private remote access, so only authorized accounts can reach the database and threat actors are kept out.</p>
-        <ul class="detail-list">
-          <li><strong>Authentication &amp; authorization:</strong> strong passwords, role-based access controls, and multi-factor authentication to limit user privileges.</li>
-          <li><strong>Auditing:</strong> authentication, authorization, and auditing mechanisms so only authorized users can access the database server.</li>
-          <li><strong>Encryption in transit:</strong> TLS instead of SSL for data in motion.</li>
-          <li><strong>Network access:</strong> IP allow-listing for corporate offices, plus private remote access for remote staff worldwide so only authorized accounts can reach the database.</li>
-        </ul>
+        <p><strong>Remediation:</strong> strong passwords, role-based access, MFA, and auditing; TLS instead of SSL; IP allow-listing with private remote access for authorized staff.</p>
       </div>
     </div>
 
@@ -971,40 +963,13 @@
   <section id="journals-documents">
     <div class="sec-label"><span class="sec-num">06</span><h2>Journals &amp; Project Documents</h2></div>
     <div class="sec-rule"></div>
-    <p class="sec-intro">Four subsections with project documents and journals linked for review.</p>
-
-    <div class="subsection-grid">
-      <article class="card subsection-card reveal" id="tryhackme-journal">
-        <h3>TryHackMe Journal</h3>
-        <p>Journal document for TryHackMe labs and coursework.</p>
-        <div class="subsection-actions">
-          <a class="journal-link" href="https://docs.google.com/document/d/18PXiqhEAqqs6-09bZQGzXHQvK-DrExasB9EL1WrTQng/edit" target="_blank" rel="noopener">Open TryHackMe Journal document ↗</a>
-        </div>
-      </article>
-
-      <article class="card subsection-card reveal" id="incident-handlers-journal">
-        <h3>Incident Handler's Journal (Coming Soon)</h3>
-        <p>Coming soon.</p>
-        <div class="subsection-actions">
-          <span class="coming-soon-pill">Coming Soon</span>
-        </div>
-      </article>
-
-      <article class="card subsection-card reveal" id="vulnerable-system-analysis">
-        <h3>Vulnerable System Analysis (Coming Soon)</h3>
-        <p>Project document: “Vulnerability assessment report”.</p>
-        <div class="subsection-actions">
-          <a class="journal-link" href="https://docs.google.com/document/d/1cHRY6D36jS3yItAc1ERr1yXp_pL3-Xizuo1xvq6nLNo/edit" target="_blank" rel="noopener">Open Vulnerability assessment report ↗</a>
-        </div>
-      </article>
-
-      <article class="card subsection-card reveal" id="sql-query">
-        <h3>SQL Query (Coming Soon)</h3>
-        <p>SQL Query project document — Apply Filters to SQL Queries.</p>
-        <div class="subsection-actions">
-          <a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">Open SQL Query project document ↗</a>
-        </div>
-      </article>
+    <div class="card reveal" style="padding:6px 10px">
+      <ul class="doc-links">
+        <li id="tryhackme-journal"><div><b>TryHackMe Journal</b> <span>— labs and coursework notes</span></div><a class="journal-link" href="https://docs.google.com/document/d/18PXiqhEAqqs6-09bZQGzXHQvK-DrExasB9EL1WrTQng/edit" target="_blank" rel="noopener">Open document ↗</a></li>
+        <li id="vulnerable-system-analysis"><div><b>Vulnerability Assessment Report</b> <span>— public database server</span></div><a class="journal-link" href="https://docs.google.com/document/d/1cHRY6D36jS3yItAc1ERr1yXp_pL3-Xizuo1xvq6nLNo/edit" target="_blank" rel="noopener">Open document ↗</a></li>
+        <li id="sql-query"><div><b>SQL Query Project</b> <span>— Apply Filters to SQL Queries, all six queries</span></div><a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">Open document ↗</a></li>
+        <li id="incident-handlers-journal"><div><b>Incident Handler's Journal</b></div><span class="coming-soon-pill">Coming Soon</span></li>
+      </ul>
     </div>
   </section>
 
@@ -1078,6 +1043,7 @@
           <li>Developed a comprehensive understanding of cybersecurity’s role in organizational security by using Linux, SQL, Python, SIEM tools, IDS, and network analyzers to identify and mitigate risks in hands-on projects, including security audits, incident responses, and vulnerability analyses</li>
           <li>Partnered with a Career Coach through biweekly 1:1s and weekly cohort workshops, sustaining 20-25 hrs/week of coursework while independently managing scheduling to meet program deadlines</li>
         </ul>
+        <p class="pill-row"><a class="journal-link" href="#case-study">Incident case study →</a><a class="journal-link" href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">SQL document ↗</a><a class="journal-link" href="https://docs.google.com/document/d/1cHRY6D36jS3yItAc1ERr1yXp_pL3-Xizuo1xvq6nLNo/edit" target="_blank" rel="noopener">Vulnerability report ↗</a></p>
         <span class="badge">In Progress · Expected 01/2027</span>
       </article>
 
@@ -1117,24 +1083,22 @@
       <p class="cta-note">Based in Winder, GA · Open to entry-level cybersecurity roles, remote across the US.</p>
     </div>
     <div class="cta-box">
-      <div class="box-label">Résumé at a glance</div>
+      <div class="box-label">Résumé at a glance — tap to jump</div>
       <ul>
-        <li>Google Cybersecurity Professional Certificate — Expected 01/2027 (Merit America)</li>
-        <li>Incident report case study — ICMP flood DDoS mapped to all five NIST CSF functions</li>
-        <li>SQL project — Apply Filters to SQL Queries: six filtered investigations using AND, OR, NOT, and LIKE</li>
-        <li>Coursework projects — Vulnerability Assessment Report (public database server, NIST SP 800-30 Rev. 1), Home Asset Inventory, Risk Register (asset: Funds), and Access Control Worksheet</li>
-        <li>Wireshark — Analyze Your First Packet activity completed with a perfect score of 100% (display filters and layer-by-layer packet dissection)</li>
-        <li>tcpdump — Capture Your First Packet activity completed with a perfect score of 100% (command-line packet capture, interface identification with sudo ifconfig)</li>
-        <li>TryHackMe — Linux &amp; Windows Fundamentals 1–3, Networking Fundamentals, and How Computers Work completed</li>
-        <li>Amazon Warehouse Associate — 300+ returned units per shift (08/2025 - Present)</li>
-        <li>Teaching foundation: Mathematics, Agricultural Science, Basic Science (2018-2021)</li>
+        <li><a href="#education">Google Cert · Jan 2027 →</a></li>
+        <li><a href="#case-study">NIST CSF case study →</a></li>
+        <li><a href="https://docs.google.com/document/d/1PDb2Ql4qp-Ne1piMxPoEkhWiELRm_Zmsyvjb8BreZ-M/edit" target="_blank" rel="noopener">SQL — all 6 queries ↗</a></li>
+        <li><a href="https://docs.google.com/document/d/1cHRY6D36jS3yItAc1ERr1yXp_pL3-Xizuo1xvq6nLNo/edit" target="_blank" rel="noopener">Vulnerability report ↗</a></li>
+        <li><a href="#projects">Coursework &amp; labs →</a></li>
+        <li><a href="https://tryhackme.com/p/oluwatonai" target="_blank" rel="noopener">TryHackMe profile ↗</a></li>
+        <li><a href="#experience">Experience — Amazon, teaching →</a></li>
       </ul>
     </div>
   </div>
 
   <footer>
     <span>© 2026 Israel Oluwatona · Winder, GA · <a href="mailto:Oluwatonai@gmail.com">Oluwatonai@gmail.com</a></span>
-    <span><a href="#top">Back to top ↑</a></span>
+    <span><a href="https://www.linkedin.com/in/Israeloluwatona" target="_blank" rel="noopener">LinkedIn ↗</a> · <a href="https://tryhackme.com/p/oluwatonai" target="_blank" rel="noopener">TryHackMe ↗</a> · <a href="#top">Back to top ↑</a></span>
   </footer>
   </div>
 </main>
